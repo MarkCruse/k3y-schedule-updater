@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16 @ 19:00:01Z",
+  "generated_utc": "2026-12-16 @ 20:00:01Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -542,16 +542,6 @@
       "skcc_nr": "21670C"
     },
     {
-      "utc_start": "03:00",
-      "utc_end": "04:00",
-      "k3y_area": "K3Y/0",
-      "session_date": "01/03/27",
-      "callsign": "N3PDT",
-      "name": "Doug",
-      "state": "MO",
-      "skcc_nr": "6861S"
-    },
-    {
       "utc_start": "06:30",
       "utc_end": "07:30",
       "k3y_area": "K3Y/1",
@@ -870,6 +860,16 @@
       "name": "Jason",
       "state": "GA",
       "skcc_nr": "26545T"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
+      "k3y_area": "K3Y/0",
+      "session_date": "01/04/27",
+      "callsign": "N3PDT",
+      "name": "Doug",
+      "state": "MO",
+      "skcc_nr": "6861S"
     },
     {
       "utc_start": "02:00",
@@ -2962,8 +2962,8 @@
       "skcc_nr": "23679S"
     },
     {
-      "utc_start": "00:00",
-      "utc_end": "00:01",
+      "utc_start": "00:01",
+      "utc_end": "00:02",
       "k3y_area": "K3Y/KH6",
       "session_date": "01/31/27",
       "callsign": "KH6ZM",
