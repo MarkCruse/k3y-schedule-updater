@@ -99,6 +99,17 @@ def main():
     else:
         import requests
         response = requests.get(URL, timeout=20)
+
+        print("HTTP status:", response.status_code)
+        print("Content-Type:", response.headers.get("Content-Type"))
+        print("Server:", response.headers.get("Server"))
+        print("Response size:", len(response.content))
+        print("Redirects:", len(response.history))
+
+        if not response.text.lstrip().startswith("K3Y Op Schedule"):
+            print("Unexpected response:")
+            print(repr(response.text[:300]))
+
         response.raise_for_status()
         raw = response.content
     records = parse(raw.decode("utf-8-sig"), args.year)
