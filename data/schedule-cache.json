@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16 @ 20:00:01Z",
+  "generated_utc": "2026-12-16 @ 21:00:01Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -2592,6 +2592,36 @@
       "skcc_nr": "23806S"
     },
     {
+      "utc_start": "04:00",
+      "utc_end": "05:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/16/27",
+      "callsign": "K7TXA",
+      "name": "Jim",
+      "state": "ID",
+      "skcc_nr": "10447T"
+    },
+    {
+      "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/16/27",
+      "callsign": "K7TXA",
+      "name": "Jim",
+      "state": "ID",
+      "skcc_nr": "10447T"
+    },
+    {
+      "utc_start": "04:00",
+      "utc_end": "05:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/17/27",
+      "callsign": "K7TXA",
+      "name": "Jim",
+      "state": "ID",
+      "skcc_nr": "10447T"
+    },
+    {
       "utc_start": "06:30",
       "utc_end": "07:30",
       "k3y_area": "K3Y/1",
@@ -2620,6 +2650,16 @@
       "name": "Amy",
       "state": "NV",
       "skcc_nr": "23812"
+    },
+    {
+      "utc_start": "17:00",
+      "utc_end": "18:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/18/27",
+      "callsign": "K7TXA",
+      "name": "Jim",
+      "state": "ID",
+      "skcc_nr": "10447T"
     },
     {
       "utc_start": "18:00",
@@ -2690,6 +2730,16 @@
       "name": "Randy",
       "state": "NC",
       "skcc_nr": "10713S"
+    },
+    {
+      "utc_start": "17:00",
+      "utc_end": "18:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/19/27",
+      "callsign": "K7TXA",
+      "name": "Jim",
+      "state": "ID",
+      "skcc_nr": "10447T"
     },
     {
       "utc_start": "18:00",
@@ -2792,6 +2842,16 @@
       "skcc_nr": "12164S"
     },
     {
+      "utc_start": "04:00",
+      "utc_end": "05:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/25/27",
+      "callsign": "K7TXA",
+      "name": "Jim",
+      "state": "ID",
+      "skcc_nr": "10447T"
+    },
+    {
       "utc_start": "13:00",
       "utc_end": "14:00",
       "k3y_area": "K3Y/7",
@@ -2810,6 +2870,16 @@
       "name": "Bill",
       "state": "MA",
       "skcc_nr": "12164S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/25/27",
+      "callsign": "K7TXA",
+      "name": "Jim",
+      "state": "ID",
+      "skcc_nr": "10447T"
     },
     {
       "utc_start": "13:00",
