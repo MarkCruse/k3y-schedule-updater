@@ -49,3 +49,10 @@ eggs/
 # Ignore all data files except schedule-cache.json
 data/*
 !data/schedule-cache.json
+
+# Local scraper development and testing
+output_soup.txt
+schedule-source.txt
+
+# Previous annual scraper versions
+scraper20[0-9][0-9].py

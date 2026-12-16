@@ -1,226 +1,116 @@
-import requests
-import re
-from bs4 import BeautifulSoup
-from datetime import datetime, timedelta, date, timezone
-import random
-import time
-
-# ---- Config variables ----
-#start_dt = date.today()
-start_dt = date(2026, 1, 2)
-dt = datetime(2026, 1, start_dt.day)
-end_year = 2027
-end_date = date(2026, 1, 31)   # last day to process
-cleaned_lines = []
-
-
-# ---- Function definitions ----
-def build_url(dt, end_year):
-    ymd = dt.strftime("%Y%m%d")
-    return (
-        f"https://skccgroup.com/cgi-bin/calendar.pl?"
-        f"end_year={end_year}&"
-        f"datestring={ymd}&"
-        f"start_month={dt.month}&"
-        f"end_date={dt.day}&"
-        f"end_month={dt.month}&"
-        f"start_year={dt.year}&"
-        f"view=Day&fromTemplate=&"
-        f"start_date={dt.day}&style=List&"
-        f"selected_datestring={ymd}&style=List"
-    )
-
-# ---- Main logic ----
-current = start_dt
-
-# DEBUG: Show starting info
-print("Scraper starting...")
-print(f"Start date: {start_dt}, End date: {end_date}")
- 
-# ---- Loop through each day ----
-while current <= end_date:
-    URL = build_url(current, end_year)
-    #print(URL)
-
-    headers = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
-    }
-
-    try:
-        response = requests.get(URL, headers=headers, timeout=15)
-        response.raise_for_status()
-        lines = response.text.splitlines()
-    except Exception as e:
-        print(f"Error: {e}")
-
-    # Parse the returned HTML
-    soup = BeautifulSoup(response.text, "html.parser")
-
-    first_span = soup.find("span", class_="text")
-
-    if first_span:
-        extracted = str(first_span)   # includes full <span class="text">...</span>
-    else:
-        extracted = ""
-
-    ########## CLEAN UP ROUTINES  ########
-
-    # --- 1. REMOVE TABS ---
-    cleaned = extracted.replace("\t", "")
-
-    # --- 2. REMOVE BLANK LINES ---
-    lines = [line for line in cleaned.splitlines() if line.strip() != ""]
-
-    # Find the first <dt> index that has a time or K3Y pattern
-    start_index = None
-    for i, line in enumerate(lines):
-        line = line.strip()
-        if "<dt>" in line:
-            # look ahead a few lines to check for time or K3Y call
-            for j in range(1, 6):
-                if i+j < len(lines):
-                    check_line = lines[i+j].strip()
-                    if re.match(r"\d{1,2}:\d{2}", check_line) or "K3Y/" in check_line:
-                        start_index = i + 1  # start after this <dt>
-                        break
-            if start_index is not None:
-                break
-
-    if start_index is not None:
-        lines = lines[start_index:]
-    else:
-        # fallback if nothing found
-        print("Warning: No session <dt> found, keeping all lines")
-
-    # --- 4. REMOVE LAST TWO LINES (closing tags and </span>) ---
-    if len(lines) >= 2:
-        lines = lines[:-2]  # drop the last two lines
-
-    # --- 5. CLEAN LINES ---
-    for line in lines:
-        line = line.lstrip()           # remove leading whitespace
-
-        # remove leading dash only
-        if line.startswith("-"):
-            line = line[1:].lstrip()
-
-        # skip unwanted lines
-        if "•" in line:
-            continue
-        if ": " in line:
-            continue
-        if line == "<dd>" or line == "<dt>":
-            continue
-
-        cleaned_lines.append(line)
-
-    # --- 6. EXTRACT DATE AND REPLACE ALL LINES CONTAINING 'datestring=' ---
-    date_match = re.search(r'datestring=(\d{8})', extracted)
-    if date_match:
-        datestring = date_match.group(1)              # e.g., '20260117'
-        date_obj = datetime.strptime(datestring, "%Y%m%d")
-        formatted_date = date_obj.strftime("%m/%d/%y")  # e.g., '01/17/26'
-
-        # Replace all lines containing 'datestring='
-        cleaned_lines = [
-            formatted_date if 'datestring=' in line else line
-            for line in cleaned_lines
-        ]
-
-    # --- 7. SPLIT LINES CONTAINING 2 OR 3 DASHES ---
-    split_lines = []
-
-    for line in cleaned_lines:
-        if '--' in line:
-            line = line.replace('--', '-')
-        line = line.strip()
-
-        # --- REMOVE EVERYTHING STARTING WITH '_' ---
-        line = re.sub(r'_.*$', '', line).strip()
-
-        dash_count = line.count('-')
-
-        # Only split if line has 2 or 3 dashes
-        if (dash_count >=2):
-            # split on dash, strip spaces, but keep empty strings
-            parts = [part.strip() for part in line.split('-')]
-            # If more than 4 parts → merge everything after the 3rd part
-            if len(parts) > 4:
-                parts = parts[:3] + ['-'.join(parts[3:])]
-
-            # Ensure 4 parts by checking the 3rd part
-            if len(parts) == 3:
-                # If the 3rd part is not exactly 2 letters, insert a blank as the 3rd part
-                parts.insert(2, "NA")
-                
-            # Clean the last element (assumed SKCC number)
-            skcc_nr = parts[-1]
-            skcc_match = re.match(r'(\d+[CTS]?)', skcc_nr)
-            parts[-1] = skcc_match.group(1) if skcc_match else skcc_nr.strip()
-
-            split_lines.extend(parts)
-            #print(parts)  # to debug
-        else:
-            #Keep lines with 0 or 1 dash intact
-            split_lines.append(line)
-
-
-    # --- FINAL CLEANED CONTENT ---
-    cleaned = "\n".join(split_lines)
-
-    #with open("output_soup.txt", "w", encoding="utf-8") as f:
-    #    f.write(cleaned)
-
-    cleaned_lines = [line.strip() for line in cleaned.splitlines() if line.strip()]
-
-    # ---------- Stealth Delay ----------
-    time.sleep(random.uniform(2.0, 5.0))  # random delay
-    
-    current += timedelta(days=1)  # increment day
-
-keys = [
-    "utc_start",
-    "utc_end",
-    "k3y_area",
-    "session_date",
-    "callsign",
-    "name",
-    "state",
-    "skcc_nr",
-]
-
-records = []
-# Only iterate over full 8-item blocks
-for i in range(0, len(cleaned_lines) - len(cleaned_lines) % 8, 8):
-    block = cleaned_lines[i:i+8]
-    record = dict(zip(keys, block))
-    records.append(record)
-# Print a single line or entire file to screen
-from pprint import pprint
-#pprint(records[0])
-#pprint(records)
-
-print(f"Number of records found: {len(records)}")
-if records:
-    print("Sample record:", records[0])
-else:
-    print("No records found. Check if page was fetched correctly.")
-
-# ---- Write records to JSON file ----
-import os
+"""K3Y January UTC schedule. Run with --input schedule-source.txt --dry-run to check offline."""
+import argparse
 import json
+import os
+import re
+import sys
+import tempfile
+from datetime import date, datetime, timezone
+from pathlib import Path
 
-os.makedirs("data", exist_ok=True)
 
-if records:
-    payload = {
-        "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d @ %H:%M:%SZ"),
-        "records": records
-    }
-    
-    with open("data/schedule-cache.json", "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2)
+EVENT_YEAR = 2027
+URL = "https://www.skccgroup.com/k3y/slot_list.php?format=txt"
+CACHE = Path(__file__).resolve().parent / "data" / "schedule-cache.json"
+STATES = set(("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN "
+              "MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA "
+              "WV WI WY PR VI GU AS MP").split())
 
-    print(f"Wrote {len(records)} records to schedule-cache.json")
-else:
-    print("No records to write — scraper may have failed or found no data")
+
+def parse(text, year):
+    lines = text.lstrip("\ufeff").splitlines()
+    header = lines[0] if lines else ""
+    match = re.search(r"Updated:\s*(\d{4}-\d\d-\d\d) @ (\d{4}) UTC\. (\d+) entr(?:ies|y)", header)
+    if not header.startswith("K3Y Op Schedule") or not match:
+        raise ValueError("Missing K3Y schedule header or count")
+    updated = datetime.strptime(match[1] + match[2], "%Y-%m-%d%H%M")
+    if (updated.year, updated.month) not in ((year - 1, 12), (year, 1), (year, 2)):
+        raise ValueError(f"Check event year {year} against source timestamp {updated} UTC")
+    expected = int(match[3])
+    records, numbers, swapped = [], {}, set()
+    for index, line in enumerate(lines[1:], 2):
+        if not line.strip():
+            continue
+        try:
+            day, start, end, area, operator = (s.strip() for s in line.split("\t"))
+            session = date(year, 1, int(day))
+            for clock in (start, end):
+                if not re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", clock):
+                    raise ValueError("invalid UTC time")
+            fields = [s.strip() for s in operator.partition("_")[0].split("-")]
+            if len(fields) == 3:
+                fields.insert(2, "NA")
+            call, name, state, number = fields
+            if not all((call, name, number, area)) or not re.fullmatch(r"\d+[CTS]?", number, re.I):
+                raise ValueError("invalid operator data")
+            if area.startswith("K3Y/") and name in STATES and state.isalpha() and len(state) > 2:
+                name, state = state, name
+                swapped.add(call)
+            number = number.upper()
+            numbers.setdefault(call, set()).add(number)
+            records.append(dict(utc_start=start, utc_end=end, k3y_area=area,
+                                session_date=session.strftime("%m/%d/%y"), callsign=call,
+                                name=name, state=state or "NA", skcc_nr=number))
+        except ValueError as error:
+            raise ValueError(f"Line {index}: {error} in {line!r}") from error
+    if not records or len(records) != expected:
+        raise ValueError(f"Header reports {expected}, parsed {len(records)}. Need a complete nonempty schedule.")
+    if swapped:
+        print("Reordered name/state for", ", ".join(sorted(swapped)))
+    for call, ids in numbers.items():
+        if len(ids) > 1:
+            print(f"Warning: {call} has multiple SKCC numbers, kept as listed: {sorted(ids)}", file=sys.stderr)
+    print(header)
+    print(f"January {year}: {len(records)} records, {len(numbers)} callsigns")
+    return sorted(records, key=lambda r: (r["session_date"], r["utc_start"], r["k3y_area"]))
+
+
+def save(records, path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        try:
+            if json.loads(path.read_text(encoding="utf-8")).get("records") == records:
+                print("Schedule unchanged")
+                return
+        except (ValueError, AttributeError):
+            pass
+    payload = dict(generated_utc=datetime.now(timezone.utc).strftime("%Y-%m-%d @ %H:%M:%SZ"),
+                   records=records)
+    with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=path.parent, delete=False) as tmp:
+        temp = Path(tmp.name)
+    try:
+        temp.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        os.replace(temp, path)
+    finally:
+        if temp.exists():
+            temp.unlink()
+    print("Wrote", path)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--year", type=int, default=EVENT_YEAR)
+    parser.add_argument("--input", type=Path, help="Read a saved text schedule instead of downloading")
+    parser.add_argument("--dry-run", action="store_true", help="Validate without writing")
+    parser.add_argument("--output", type=Path, default=CACHE)
+    args = parser.parse_args()
+    if args.input:
+        raw = args.input.read_bytes()
+    else:
+        import requests
+        response = requests.get(URL, timeout=20)
+        response.raise_for_status()
+        raw = response.content
+    records = parse(raw.decode("utf-8-sig"), args.year)
+    if args.dry_run:
+        print("Sample:", records[0])
+        print("Dry run complete. No files written.")
+    else:
+        save(records, args.output)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (OSError, ValueError) as exc:
+        sys.exit(f"Schedule update failed: {exc}")

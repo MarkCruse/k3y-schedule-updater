@@ -1,86 +1,53 @@
 name: Update SKCC Schedule Cache
 
-on:
+"on":
   schedule:
-    # Covers 7:13 AM EST to 6:58 PM EST (12:13 to 23:58 UTC)
-    - cron: '13,28,43,58 12-23 * 1 *'
-
-    # Covers 7:13 PM EST to 10:58 PM EST (00:13 to 03:58 UTC)
-    - cron: '13,28,43,58 0-3 * 1 *'
+    # Lexington, KY local time. Schedule data stays in UTC.
+    - cron: '0 * 15-31 12 *'
+      timezone: America/New_York
+    - cron: '0,15,30,45 * * 1 *'
+      timezone: America/New_York
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k3y-schedule-cache
+  cancel-in-progress: false
 
 jobs:
   update-schedule:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
-
-      # --------------------------
-      # 1) Diagnostics (light)
-      # --------------------------
-      - name: Log workflow trigger
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install requirements
+        run: python -m pip install -r requirements.txt
+      - name: Download and validate January schedule
         shell: bash
         run: |
-          set +e
-          echo "=== Workflow triggered at (UTC) ==="
-          date -u
-          echo "Event: ${{ github.event_name }}"
-          echo "=== Working directory before checkout ==="
-          pwd
-          echo "Contents:"
-          ls -R .
-          echo "=========================================="
-
-
-      # --------------------------
-      # 2) Checkout repo
-      # --------------------------
-      - name: Check out repository
-        uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-
-      # --------------------------
-      # 3) Setup Python
-      # --------------------------
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.10'
-
-      # --------------------------
-      # 4) Install dependencies
-      # --------------------------
-      - name: Install requirements
-        run: pip install beautifulsoup4 requests
-
-      # --------------------------
-      # 5) Run scraper
-      # --------------------------
-      - name: Run scraper script
-        run: |
-          echo "=== Running scraper.py ==="
-          python scraper.py
-          echo "=== After scraper.py ==="
-          ls -R data || echo "data folder missing"
-
-      # --------------------------
-      # 6) Commit & push results
-      # --------------------------
-      - name: Commit and push changes
-        run: |
-          echo "=== Preparing git commit ==="
-
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "GitHub Actions"
-
-          git add -f data/schedule-cache.json || true
-
-          if ! git diff --cached --quiet; then
-            echo "Changes detected – committing..."
-            git commit -m "Update schedule-cache.json [skip ci]"
-            echo "Pushing..."
-            git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git HEAD:main
-          else
-            echo "No changes to commit."
+          export TZ=America/New_York
+          year=$(date +%Y)
+          if [[ $(date +%m) == 12 ]]; then
+            year=$((year + 1))
           fi
+          python scraper.py --year "$year"
+      - name: Publish changed schedule
+        shell: bash
+        run: |
+          git add -- data/schedule-cache.json
+          if git diff --cached --quiet; then
+            echo "Schedule unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update K3Y schedule cache"
+          git push origin HEAD:main
