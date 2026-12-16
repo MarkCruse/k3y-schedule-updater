@@ -1,0 +1,13 @@
+[Unit]
+Description=K3Y Schedule Cache Updater
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=mark
+WorkingDirectory=/home/mark/Documents/k3y-schedule-updater
+ExecStart=/home/mark/Documents/k3y-schedule-updater/update_schedule.sh
+TimeoutStartSec=300
+StandardOutput=journal
+StandardError=journal
