@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17 @ 18:00:01Z",
+  "generated_utc": "2026-12-17 @ 18:54:44Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -914,6 +914,16 @@
     {
       "utc_start": "22:00",
       "utc_end": "23:00",
+      "k3y_area": "K3Y/0",
+      "session_date": "01/03/27",
+      "callsign": "W9KMK",
+      "name": "Gene",
+      "state": "MO",
+      "skcc_nr": "19270S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/03/27",
       "callsign": "KC4NO",
@@ -1664,6 +1674,16 @@
     {
       "utc_start": "22:00",
       "utc_end": "23:00",
+      "k3y_area": "K3Y/0",
+      "session_date": "01/05/27",
+      "callsign": "W9KMK",
+      "name": "Gene",
+      "state": "MO",
+      "skcc_nr": "19270S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/05/27",
       "callsign": "N8KR",
@@ -2130,6 +2150,16 @@
       "name": "Pete",
       "state": "TN",
       "skcc_nr": "16465S"
+    },
+    {
+      "utc_start": "16:00",
+      "utc_end": "17:00",
+      "k3y_area": "K3Y/0",
+      "session_date": "01/07/27",
+      "callsign": "W9KMK",
+      "name": "Gene",
+      "state": "MO",
+      "skcc_nr": "19270S"
     },
     {
       "utc_start": "16:00",
