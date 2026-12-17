@@ -1,6 +1,16 @@
 {
-  "generated_utc": "2026-12-17 @ 19:30:01Z",
+  "generated_utc": "2026-12-17 @ 22:00:01Z",
   "records": [
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/02/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
     {
       "utc_start": "00:00",
       "utc_end": "01:00",
@@ -514,6 +524,16 @@
     {
       "utc_start": "23:00",
       "utc_end": "23:59",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/02/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:59",
       "k3y_area": "K3Y/1",
       "session_date": "01/02/27",
       "callsign": "W1TAG",
@@ -540,6 +560,16 @@
       "name": "Arvid",
       "state": "AK",
       "skcc_nr": "21670C"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/03/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
     },
     {
       "utc_start": "00:00",
@@ -2694,12 +2724,32 @@
     {
       "utc_start": "23:00",
       "utc_end": "23:59",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/08/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:59",
       "k3y_area": "K3Y/4",
       "session_date": "01/08/27",
       "callsign": "KM4JEG",
       "name": "Bobby",
       "state": "NC",
       "skcc_nr": "24599"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/09/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
     },
     {
       "utc_start": "00:00",
@@ -2830,6 +2880,26 @@
       "name": "Rich",
       "state": "AZ",
       "skcc_nr": "28561S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:59",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/09/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/10/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
     },
     {
       "utc_start": "00:00",
@@ -3822,6 +3892,46 @@
       "skcc_nr": "9441S"
     },
     {
+      "utc_start": "23:00",
+      "utc_end": "23:59",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/22/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/23/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:59",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/23/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/24/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
+    {
       "utc_start": "00:00",
       "utc_end": "02:00",
       "k3y_area": "K3Y/6",
@@ -4184,12 +4294,32 @@
     {
       "utc_start": "23:00",
       "utc_end": "23:59",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/29/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:59",
       "k3y_area": "K3Y/7",
       "session_date": "01/29/27",
       "callsign": "K7VM",
       "name": "Craig",
       "state": "WA",
       "skcc_nr": "3070S"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/30/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
     },
     {
       "utc_start": "09:00",
@@ -4210,6 +4340,16 @@
       "name": "Jeff",
       "state": "TN",
       "skcc_nr": "26302S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:59",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/30/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
     },
     {
       "utc_start": "00:00",
@@ -4240,6 +4380,16 @@
       "name": "Brian",
       "state": "Zambia",
       "skcc_nr": "9892"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "AS-JPN",
+      "session_date": "01/31/27",
+      "callsign": "JJ1FXF",
+      "name": "HIRO",
+      "state": "JAPAN",
+      "skcc_nr": "22608S"
     },
     {
       "utc_start": "00:00",
