@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17 @ 18:54:44Z",
+  "generated_utc": "2026-12-17 @ 19:30:01Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -560,6 +560,16 @@
       "name": "Ron",
       "state": "NY",
       "skcc_nr": "29787T"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "02:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/03/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
     },
     {
       "utc_start": "01:00",
@@ -1253,6 +1263,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/04/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/04/27",
@@ -1560,6 +1580,16 @@
       "name": "Jeff",
       "state": "NC",
       "skcc_nr": "13884S"
+    },
+    {
+      "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/05/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
     },
     {
       "utc_start": "18:00",
@@ -1903,6 +1933,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/06/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/06/27",
@@ -2210,6 +2250,16 @@
       "name": "Jeff",
       "state": "NC",
       "skcc_nr": "13884S"
+    },
+    {
+      "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/07/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
     },
     {
       "utc_start": "18:00",
@@ -2793,6 +2843,16 @@
     },
     {
       "utc_start": "00:00",
+      "utc_end": "02:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/10/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "00:00",
       "utc_end": "23:59",
       "k3y_area": "K3Y/8",
       "session_date": "01/10/27",
@@ -2932,6 +2992,16 @@
       "skcc_nr": "20093S"
     },
     {
+      "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/11/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
       "utc_start": "19:00",
       "utc_end": "20:00",
       "k3y_area": "K3Y/7",
@@ -3033,6 +3103,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/12/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/12/27",
@@ -3123,6 +3203,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/13/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/13/27",
@@ -3160,6 +3250,16 @@
       "name": "Bob",
       "state": "AZ",
       "skcc_nr": "9441S"
+    },
+    {
+      "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/14/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
     },
     {
       "utc_start": "18:00",
@@ -3312,6 +3412,16 @@
       "skcc_nr": "10447T"
     },
     {
+      "utc_start": "00:00",
+      "utc_end": "02:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/17/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
       "utc_start": "04:00",
       "utc_end": "05:00",
       "k3y_area": "K3Y/7",
@@ -3443,6 +3553,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/18/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/18/27",
@@ -3563,6 +3683,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/19/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/19/27",
@@ -3613,6 +3743,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/20/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/20/27",
@@ -3640,6 +3780,16 @@
       "name": "Craig",
       "state": "WA",
       "skcc_nr": "3070S"
+    },
+    {
+      "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/21/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
     },
     {
       "utc_start": "03:00",
@@ -3670,6 +3820,16 @@
       "name": "Bob",
       "state": "AZ",
       "skcc_nr": "9441S"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "02:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/24/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
     },
     {
       "utc_start": "06:30",
@@ -3813,6 +3973,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/25/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/25/27",
@@ -3883,6 +4053,16 @@
     },
     {
       "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/26/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/26/27",
@@ -3912,6 +4092,16 @@
       "skcc_nr": "22002T"
     },
     {
+      "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/27/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
+    },
+    {
       "utc_start": "17:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/7",
@@ -3930,6 +4120,16 @@
       "name": "Gary",
       "state": "VT",
       "skcc_nr": "30308C"
+    },
+    {
+      "utc_start": "18:00",
+      "utc_end": "20:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/28/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
     },
     {
       "utc_start": "18:00",
@@ -4040,6 +4240,16 @@
       "name": "Brian",
       "state": "Zambia",
       "skcc_nr": "9892"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "02:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/31/27",
+      "callsign": "N0CW",
+      "name": "Chuck",
+      "state": "CA",
+      "skcc_nr": "23240S"
     },
     {
       "utc_start": "00:00",
