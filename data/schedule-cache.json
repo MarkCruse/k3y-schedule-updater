@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17 @ 13:02:25Z",
+  "generated_utc": "2026-12-17 @ 13:32:30Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -760,6 +760,16 @@
       "name": "Rich",
       "state": "AZ",
       "skcc_nr": "28561S"
+    },
+    {
+      "utc_start": "17:00",
+      "utc_end": "18:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/03/27",
+      "callsign": "K1ARR",
+      "name": "Art",
+      "state": "VT",
+      "skcc_nr": "2775S"
     },
     {
       "utc_start": "17:00",
