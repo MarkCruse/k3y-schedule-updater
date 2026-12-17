@@ -2,8 +2,8 @@
 Description=K3Y Automatic Schedule Updates
 
 [Timer]
-# December 15-31: hourly
-OnCalendar=*-12-15..31 *:00:00 America/New_York
+# December 15-31: every 30 minutes
+OnCalendar=*-12-15..31 *:00,30:00 America/New_York
 
 # January 1-31: every 15 minutes
 OnCalendar=*-01-* *:00,15,30,45:00 America/New_York
