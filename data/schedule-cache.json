@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17 @ 13:32:30Z",
+  "generated_utc": "2026-12-17 @ 15:00:02Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -662,16 +662,6 @@
       "skcc_nr": "25716T"
     },
     {
-      "utc_start": "10:00",
-      "utc_end": "11:00",
-      "k3y_area": "K3Y/4",
-      "session_date": "01/03/27",
-      "callsign": "KW4NJA",
-      "name": "Scott",
-      "state": "GA",
-      "skcc_nr": "25716T"
-    },
-    {
       "utc_start": "12:00",
       "utc_end": "13:00",
       "k3y_area": "K3Y/3",
@@ -1103,7 +1093,7 @@
     },
     {
       "utc_start": "13:00",
-      "utc_end": "15:00",
+      "utc_end": "14:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/04/27",
       "callsign": "W1DV",
@@ -1130,6 +1120,16 @@
       "name": "Jeff",
       "state": "NC",
       "skcc_nr": "13884S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "K3Y/8",
+      "session_date": "01/04/27",
+      "callsign": "AC8KJ",
+      "name": "George",
+      "state": "OH",
+      "skcc_nr": "8611T"
     },
     {
       "utc_start": "14:00",
@@ -2200,16 +2200,6 @@
       "name": "John",
       "state": "PA",
       "skcc_nr": "11705S"
-    },
-    {
-      "utc_start": "21:00",
-      "utc_end": "22:00",
-      "k3y_area": "K3Y/4",
-      "session_date": "01/07/27",
-      "callsign": "KW4NJA",
-      "name": "Scott",
-      "state": "GA",
-      "skcc_nr": "25716T"
     },
     {
       "utc_start": "21:00",
