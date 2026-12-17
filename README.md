@@ -36,7 +36,7 @@ git log -1 --oneline -- data/schedule-cache.json
 
 | Lexington time (America/New_York) | Frequency |
 | --- | --- |
-| December 15–31 | Hourly at :00, starting at midnight |
+| December 15–31 | Every 30 minutes at :00 and :30, starting at midnight |
 | January 1–31 | Every hour at :00, :15, :30 and :45 |
 | February 1–December 14 | No scheduled runs |
 
