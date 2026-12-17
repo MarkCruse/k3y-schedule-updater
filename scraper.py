@@ -37,6 +37,13 @@ def parse(text, year):
             for clock in (start, end):
                 if not re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", clock):
                     raise ValueError("invalid UTC time")
+            # Some entries use CALL_ST-Name-Number. Keep trailing _notes separate.
+            alternate = re.fullmatch(
+                r"([A-Z0-9/]+)_([A-Z]{2})-([^-_]+)-(\d+[CTS]?)(?:_.*)?",
+                operator, re.I,
+            )
+            if alternate and alternate[2].upper() in STATES:
+                operator = "-".join((alternate[1], alternate[3], alternate[2].upper(), alternate[4]))
             fields = [s.strip() for s in operator.partition("_")[0].split("-")]
             if len(fields) == 3:
                 fields.insert(2, "NA")
