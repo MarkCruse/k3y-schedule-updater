@@ -39,12 +39,13 @@ def parse(text, year):
                     raise ValueError("invalid UTC time")
             # Some entries use CALL_ST-Name-Number. Keep trailing _notes separate.
             alternate = re.fullmatch(
-                r"([A-Z0-9/]+)_([A-Z]{2})-([^-_]+)-(\d+[CTS]?)(?:_.*)?",
+                r"([A-Z0-9/]+)_([A-Z]{2})-([^-]+)-(\d+[CTS]?)(?:_.*)?",
                 operator, re.I,
             )
             if alternate and alternate[2].upper() in STATES:
                 operator = "-".join((alternate[1], alternate[3], alternate[2].upper(), alternate[4]))
-            fields = [s.strip() for s in operator.partition("_")[0].split("-")]
+            operator = re.sub(r"(-\d+[CTS]?)_.*$", r"\1", operator, flags=re.I)
+            fields = [s.strip() for s in operator.split("-")]
             if len(fields) == 3:
                 fields.insert(2, "NA")
             call, name, state, number = fields
