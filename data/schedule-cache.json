@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18 @ 17:00:01Z",
+  "generated_utc": "2026-12-18 @ 18:00:01Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -5490,6 +5490,16 @@
       "name": "Chuck",
       "state": "CA",
       "skcc_nr": "23240S"
+    },
+    {
+      "utc_start": "21:00",
+      "utc_end": "22:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/27/27",
+      "callsign": "ND4DX",
+      "name": "Fred",
+      "state": "FL",
+      "skcc_nr": "25524T"
     },
     {
       "utc_start": "22:00",
