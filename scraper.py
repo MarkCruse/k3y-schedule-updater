@@ -5,7 +5,7 @@ import os
 import re
 import sys
 import tempfile
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 from pathlib import Path
 
 
@@ -70,20 +70,20 @@ def parse(text, year):
             print(f"Warning: {call} has multiple SKCC numbers, kept as listed: {sorted(ids)}", file=sys.stderr)
     print(header)
     print(f"January {year}: {len(records)} records, {len(numbers)} callsigns")
-    return sorted(records, key=lambda r: (r["session_date"], r["utc_start"], r["k3y_area"]))
+    records.sort(key=lambda r: (r["session_date"], r["utc_start"], r["k3y_area"]))
+    return records, updated
 
 
-def save(records, path):
+def save(records, updated, path):
+    payload = dict(generated_utc=updated.strftime("%Y-%m-%d @ %H:%M:%SZ"), records=records)
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists():
         try:
-            if json.loads(path.read_text(encoding="utf-8")).get("records") == records:
+            if json.loads(path.read_text(encoding="utf-8")) == payload:
                 print("Schedule unchanged")
                 return
         except (ValueError, AttributeError):
             pass
-    payload = dict(generated_utc=datetime.now(timezone.utc).strftime("%Y-%m-%d @ %H:%M:%SZ"),
-                   records=records)
     with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=path.parent, delete=False) as tmp:
         temp = Path(tmp.name)
     try:
@@ -120,12 +120,12 @@ def main():
 
         response.raise_for_status()
         raw = response.content
-    records = parse(raw.decode("utf-8-sig"), args.year)
+    records, updated = parse(raw.decode("utf-8-sig"), args.year)
     if args.dry_run:
         print("Sample:", records[0])
         print("Dry run complete. No files written.")
     else:
-        save(records, args.output)
+        save(records, updated, args.output)
 
 
 if __name__ == "__main__":
