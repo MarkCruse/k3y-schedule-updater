@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19 @ 17:13:00Z",
+  "generated_utc": "2026-12-19 @ 20:26:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -3584,6 +3584,16 @@
     {
       "utc_start": "14:00",
       "utc_end": "15:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/09/27",
+      "callsign": "NM1W",
+      "name": "Jim",
+      "state": "NH",
+      "skcc_nr": "13718S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "15:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/09/27",
       "callsign": "K4TNE",
@@ -3782,6 +3792,16 @@
       "skcc_nr": "25716T"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "15:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/10/27",
+      "callsign": "NM1W",
+      "name": "Jim",
+      "state": "NH",
+      "skcc_nr": "13718S"
+    },
+    {
       "utc_start": "18:00",
       "utc_end": "20:00",
       "k3y_area": "K3Y/4",
@@ -3930,6 +3950,16 @@
       "name": "Amy",
       "state": "NV",
       "skcc_nr": "23812"
+    },
+    {
+      "utc_start": "15:00",
+      "utc_end": "16:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/11/27",
+      "callsign": "NM1W",
+      "name": "Jim",
+      "state": "NH",
+      "skcc_nr": "13718S"
     },
     {
       "utc_start": "16:00",
