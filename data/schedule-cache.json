@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19 @ 03:57:00Z",
+  "generated_utc": "2026-12-19 @ 16:55:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -310,6 +310,16 @@
       "name": "Dave",
       "state": "NC",
       "skcc_nr": "1433S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "15:00",
+      "k3y_area": "K3Y/0",
+      "session_date": "01/02/27",
+      "callsign": "KA8HDE",
+      "name": "Chuck",
+      "state": "MN",
+      "skcc_nr": "6913S"
     },
     {
       "utc_start": "14:00",
@@ -900,6 +910,16 @@
       "name": "Jeff",
       "state": "NC",
       "skcc_nr": "13884S"
+    },
+    {
+      "utc_start": "13:00",
+      "utc_end": "14:00",
+      "k3y_area": "K3Y/0",
+      "session_date": "01/03/27",
+      "callsign": "KA8HDE",
+      "name": "Chuck",
+      "state": "MN",
+      "skcc_nr": "6913S"
     },
     {
       "utc_start": "13:00",
