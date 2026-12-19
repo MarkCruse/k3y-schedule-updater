@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19 @ 16:55:00Z",
+  "generated_utc": "2026-12-19 @ 17:13:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -373,6 +373,16 @@
     },
     {
       "utc_start": "15:00",
+      "utc_end": "17:00",
+      "k3y_area": "K3Y/3",
+      "session_date": "01/02/27",
+      "callsign": "KA3BPN",
+      "name": "Tony",
+      "state": "PA",
+      "skcc_nr": "29671S"
+    },
+    {
+      "utc_start": "15:00",
       "utc_end": "16:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/02/27",
@@ -664,6 +674,16 @@
     {
       "utc_start": "23:00",
       "utc_end": "23:59",
+      "k3y_area": "K3Y/3",
+      "session_date": "01/02/27",
+      "callsign": "KA3BPN",
+      "name": "Tony",
+      "state": "PA",
+      "skcc_nr": "29671S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:59",
       "k3y_area": "K3Y/4",
       "session_date": "01/02/27",
       "callsign": "K4TNE",
@@ -710,6 +730,16 @@
       "name": "Ron",
       "state": "NY",
       "skcc_nr": "29787T"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:00",
+      "k3y_area": "K3Y/3",
+      "session_date": "01/03/27",
+      "callsign": "KA3BPN",
+      "name": "Tony",
+      "state": "PA",
+      "skcc_nr": "29671S"
     },
     {
       "utc_start": "00:00",
