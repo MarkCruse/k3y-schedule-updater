@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20 @ 18:44:00Z",
+  "generated_utc": "2026-12-20 @ 19:16:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -1932,6 +1932,16 @@
       "skcc_nr": "5919S"
     },
     {
+      "utc_start": "03:00",
+      "utc_end": "04:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/05/27",
+      "callsign": "ND4DX",
+      "name": "Fred",
+      "state": "FL",
+      "skcc_nr": "25524T"
+    },
+    {
       "utc_start": "04:00",
       "utc_end": "06:00",
       "k3y_area": "OC-AUS",
@@ -2850,6 +2860,16 @@
       "name": "Pete",
       "state": "TN",
       "skcc_nr": "16465S"
+    },
+    {
+      "utc_start": "03:00",
+      "utc_end": "04:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/07/27",
+      "callsign": "ND4DX",
+      "name": "Fred",
+      "state": "FL",
+      "skcc_nr": "25524T"
     },
     {
       "utc_start": "04:00",
@@ -4454,6 +4474,16 @@
     {
       "utc_start": "19:00",
       "utc_end": "20:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/13/27",
+      "callsign": "ND4DX",
+      "name": "Fred",
+      "state": "FL",
+      "skcc_nr": "25524T"
+    },
+    {
+      "utc_start": "19:00",
+      "utc_end": "20:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/13/27",
       "callsign": "N7WI",
@@ -5350,6 +5380,16 @@
       "name": "Doc",
       "state": "WA",
       "skcc_nr": "2714T"
+    },
+    {
+      "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/20/27",
+      "callsign": "ND4DX",
+      "name": "Fred",
+      "state": "FL",
+      "skcc_nr": "25524T"
     },
     {
       "utc_start": "21:00",
