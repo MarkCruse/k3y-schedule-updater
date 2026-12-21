@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20 @ 19:16:00Z",
+  "generated_utc": "2026-12-21 @ 00:31:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -706,10 +706,10 @@
       "utc_end": "23:59",
       "k3y_area": "K3Y/7",
       "session_date": "01/02/27",
-      "callsign": "AC7DD",
-      "name": "David",
-      "state": "AZ",
-      "skcc_nr": "31271"
+      "callsign": "WB7BWZ",
+      "name": "Bob",
+      "state": "MT",
+      "skcc_nr": "20956S"
     },
     {
       "utc_start": "23:00",
