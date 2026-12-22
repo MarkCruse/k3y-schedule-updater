@@ -5472,6 +5472,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "15:00",
+      "utc_end": "16:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/21/27",
+      "callsign": "NC4RT",
+      "name": "Randy",
+      "state": "NC",
+      "skcc_nr": "10713S"
+    },
+    {
       "utc_start": "17:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/6",
