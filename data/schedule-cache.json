@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22 @ 14:30:00Z",
+  "generated_utc": "2026-12-22 @ 19:25:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -560,6 +560,16 @@
       "name": "Tom",
       "state": "VT",
       "skcc_nr": "4889T"
+    },
+    {
+      "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/02/27",
+      "callsign": "W4CMG",
+      "name": "Cathy",
+      "state": "TN",
+      "skcc_nr": "20093S"
     },
     {
       "utc_start": "20:00",
@@ -4030,6 +4040,16 @@
       "name": "Jeff",
       "state": "TN",
       "skcc_nr": "26302S"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/11/27",
+      "callsign": "W4CMG",
+      "name": "Cathy",
+      "state": "TN",
+      "skcc_nr": "20093S"
     },
     {
       "utc_start": "05:00",
