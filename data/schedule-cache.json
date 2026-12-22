@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22 @ 19:25:00Z",
+  "generated_utc": "2026-12-22 @ 19:33:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -1953,6 +1953,16 @@
     },
     {
       "utc_start": "04:00",
+      "utc_end": "05:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/05/27",
+      "callsign": "N3RTW",
+      "name": "Sean",
+      "state": "VA",
+      "skcc_nr": "24005S"
+    },
+    {
+      "utc_start": "04:00",
       "utc_end": "06:00",
       "k3y_area": "OC-AUS",
       "session_date": "01/05/27",
@@ -2913,6 +2923,16 @@
     },
     {
       "utc_start": "04:00",
+      "utc_end": "05:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/07/27",
+      "callsign": "N3RTW",
+      "name": "Sean",
+      "state": "VA",
+      "skcc_nr": "24005S"
+    },
+    {
+      "utc_start": "04:00",
       "utc_end": "06:00",
       "k3y_area": "OC-AUS",
       "session_date": "01/07/27",
@@ -3680,6 +3700,16 @@
       "name": "RJ",
       "state": "WY",
       "skcc_nr": "23485T"
+    },
+    {
+      "utc_start": "03:00",
+      "utc_end": "04:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/09/27",
+      "callsign": "N3RTW",
+      "name": "Sean",
+      "state": "VA",
+      "skcc_nr": "24005S"
     },
     {
       "utc_start": "04:00",
