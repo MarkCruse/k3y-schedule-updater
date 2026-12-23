@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23 @ 22:30:00Z",
+  "generated_utc": "2026-12-23 @ 22:59:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -4143,6 +4143,16 @@
     },
     {
       "utc_start": "22:00",
+      "utc_end": "22:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/09/27",
+      "callsign": "K0RO",
+      "name": "Ralph",
+      "state": "MS",
+      "skcc_nr": "14800S"
+    },
+    {
+      "utc_start": "22:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/09/27",
@@ -4180,6 +4190,16 @@
       "name": "Jeff",
       "state": "NC",
       "skcc_nr": "13884S"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "00:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/10/27",
+      "callsign": "K0RO",
+      "name": "Ralph",
+      "state": "MS",
+      "skcc_nr": "14800S"
     },
     {
       "utc_start": "00:00",
@@ -4230,6 +4250,16 @@
       "name": "Scott",
       "state": "GA",
       "skcc_nr": "25716T"
+    },
+    {
+      "utc_start": "13:00",
+      "utc_end": "15:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/10/27",
+      "callsign": "KM5PO",
+      "name": "Jim",
+      "state": "TX",
+      "skcc_nr": "19371T"
     },
     {
       "utc_start": "14:00",
@@ -4330,6 +4360,16 @@
       "name": "Mark",
       "state": "KY",
       "skcc_nr": "25318S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "22:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/10/27",
+      "callsign": "K0RO",
+      "name": "Ralph",
+      "state": "MS",
+      "skcc_nr": "14800S"
     },
     {
       "utc_start": "23:00",
@@ -4652,6 +4692,16 @@
       "skcc_nr": "10713S"
     },
     {
+      "utc_start": "15:00",
+      "utc_end": "15:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/12/27",
+      "callsign": "KG5IEE",
+      "name": "Randal",
+      "state": "TX",
+      "skcc_nr": "20496S"
+    },
+    {
       "utc_start": "16:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/4",
@@ -4660,6 +4710,16 @@
       "name": "John_Paul",
       "state": "NC",
       "skcc_nr": "32S"
+    },
+    {
+      "utc_start": "16:00",
+      "utc_end": "17:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/12/27",
+      "callsign": "K9OZ",
+      "name": "Bruce",
+      "state": "AR",
+      "skcc_nr": "27580"
     },
     {
       "utc_start": "17:00",
@@ -5212,6 +5272,16 @@
       "skcc_nr": "23806S"
     },
     {
+      "utc_start": "00:00",
+      "utc_end": "01:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/16/27",
+      "callsign": "K9OZ",
+      "name": "Bruce",
+      "state": "AR",
+      "skcc_nr": "27580"
+    },
+    {
       "utc_start": "04:00",
       "utc_end": "05:00",
       "k3y_area": "K3Y/7",
@@ -5320,6 +5390,16 @@
       "name": "Scott",
       "state": "GA",
       "skcc_nr": "25716T"
+    },
+    {
+      "utc_start": "11:00",
+      "utc_end": "13:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/17/27",
+      "callsign": "KM5PO",
+      "name": "Jim",
+      "state": "TX",
+      "skcc_nr": "19371T"
     },
     {
       "utc_start": "12:00",
@@ -5722,6 +5802,16 @@
       "skcc_nr": "11440T"
     },
     {
+      "utc_start": "03:00",
+      "utc_end": "04:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/20/27",
+      "callsign": "K9OZ",
+      "name": "Bruce",
+      "state": "AR",
+      "skcc_nr": "27580"
+    },
+    {
       "utc_start": "16:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/0",
@@ -5982,6 +6072,16 @@
       "skcc_nr": "22608S"
     },
     {
+      "utc_start": "02:00",
+      "utc_end": "02:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/23/27",
+      "callsign": "KG5IEE",
+      "name": "Randal",
+      "state": "TX",
+      "skcc_nr": "20496S"
+    },
+    {
       "utc_start": "16:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/4",
@@ -6072,6 +6172,16 @@
       "skcc_nr": "25716T"
     },
     {
+      "utc_start": "11:00",
+      "utc_end": "13:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/24/27",
+      "callsign": "KM5PO",
+      "name": "Jim",
+      "state": "TX",
+      "skcc_nr": "19371T"
+    },
+    {
       "utc_start": "12:00",
       "utc_end": "13:00",
       "k3y_area": "K3Y/1",
@@ -6110,6 +6220,16 @@
       "name": "Jordan",
       "state": "OR",
       "skcc_nr": "24194S"
+    },
+    {
+      "utc_start": "20:00",
+      "utc_end": "21:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/24/27",
+      "callsign": "K9OZ",
+      "name": "Bruce",
+      "state": "AR",
+      "skcc_nr": "27580"
     },
     {
       "utc_start": "21:00",
@@ -6320,6 +6440,16 @@
       "name": "Randy",
       "state": "NC",
       "skcc_nr": "10713S"
+    },
+    {
+      "utc_start": "15:00",
+      "utc_end": "15:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/26/27",
+      "callsign": "KG5IEE",
+      "name": "Randal",
+      "state": "TX",
+      "skcc_nr": "20496S"
     },
     {
       "utc_start": "17:00",
