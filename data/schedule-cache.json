@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23 @ 17:00:00Z",
+  "generated_utc": "2026-12-23 @ 20:09:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -6666,7 +6666,7 @@
       "utc_end": "23:59",
       "k3y_area": "K3Y/7",
       "session_date": "01/31/27",
-      "callsign": "KJ7GNB?",
+      "callsign": "KJ7GNB",
       "name": "Bill",
       "state": "MT",
       "skcc_nr": "20930S"
