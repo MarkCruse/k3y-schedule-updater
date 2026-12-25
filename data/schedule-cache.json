@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25 @ 09:33:00Z",
+  "generated_utc": "2026-12-25 @ 16:50:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -1243,7 +1243,7 @@
     },
     {
       "utc_start": "13:00",
-      "utc_end": "15:59",
+      "utc_end": "14:59",
       "k3y_area": "K3Y/5",
       "session_date": "01/03/27",
       "callsign": "KM5PO",
@@ -3133,7 +3133,7 @@
     },
     {
       "utc_start": "13:00",
-      "utc_end": "15:59",
+      "utc_end": "14:59",
       "k3y_area": "K3Y/5",
       "session_date": "01/06/27",
       "callsign": "KM5PO",
@@ -5143,7 +5143,7 @@
     },
     {
       "utc_start": "13:00",
-      "utc_end": "15:59",
+      "utc_end": "14:59",
       "k3y_area": "K3Y/5",
       "session_date": "01/10/27",
       "callsign": "KM5PO",
