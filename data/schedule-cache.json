@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25 @ 00:28:00Z",
+  "generated_utc": "2026-12-25 @ 07:52:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -1123,6 +1123,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/03/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "15:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/03/27",
@@ -1660,6 +1670,16 @@
       "name": "Amy",
       "state": "NV",
       "skcc_nr": "23812"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/04/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
     },
     {
       "utc_start": "14:00",
@@ -2223,6 +2243,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/05/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "15:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/05/27",
@@ -2744,6 +2774,16 @@
     {
       "utc_start": "14:00",
       "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/06/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
       "k3y_area": "K3Y/1",
       "session_date": "01/06/27",
       "callsign": "WB1ANA",
@@ -3233,6 +3273,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/07/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "15:00",
       "k3y_area": "K3Y/0",
       "session_date": "01/07/27",
@@ -3704,6 +3754,16 @@
     {
       "utc_start": "14:00",
       "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/08/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
       "k3y_area": "K3Y/1",
       "session_date": "01/08/27",
       "callsign": "WB1ANA",
@@ -4123,6 +4183,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/09/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "15:00",
       "k3y_area": "K3Y/1",
       "session_date": "01/09/27",
@@ -4383,6 +4453,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/10/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "15:00",
       "k3y_area": "K3Y/1",
       "session_date": "01/10/27",
@@ -4582,6 +4662,16 @@
       "skcc_nr": "23812"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/11/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "15:00",
       "utc_end": "16:00",
       "k3y_area": "K3Y/1",
@@ -4822,6 +4912,16 @@
       "skcc_nr": "23812"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/12/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "15:00",
       "utc_end": "16:00",
       "k3y_area": "K3Y/4",
@@ -5002,6 +5102,16 @@
       "skcc_nr": "29363S"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/13/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "17:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/6",
@@ -5160,6 +5270,16 @@
       "name": "Tom",
       "state": "OR",
       "skcc_nr": "22868S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/14/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
     },
     {
       "utc_start": "15:00",
@@ -5312,6 +5432,16 @@
       "skcc_nr": "29363S"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/15/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "16:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/4",
@@ -5462,6 +5592,16 @@
       "skcc_nr": "29837S"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/16/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "18:00",
       "utc_end": "20:00",
       "k3y_area": "K3Y/4",
@@ -5570,6 +5710,16 @@
       "name": "Adam",
       "state": "MA",
       "skcc_nr": "29216"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/17/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
     },
     {
       "utc_start": "14:00",
@@ -5712,6 +5862,16 @@
       "skcc_nr": "23812"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/18/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "17:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/6",
@@ -5862,6 +6022,16 @@
       "skcc_nr": "23812"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/19/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "15:00",
       "utc_end": "16:00",
       "k3y_area": "K3Y/4",
@@ -5992,6 +6162,16 @@
       "skcc_nr": "27580"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/20/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "16:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/0",
@@ -6102,6 +6282,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/21/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "15:00",
       "utc_end": "16:00",
       "k3y_area": "K3Y/4",
@@ -6192,6 +6382,16 @@
       "skcc_nr": "20696S"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/22/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "16:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/4",
@@ -6270,6 +6470,16 @@
       "name": "Randal",
       "state": "TX",
       "skcc_nr": "20496S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/23/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
     },
     {
       "utc_start": "16:00",
@@ -6390,6 +6600,16 @@
       "name": "Adam",
       "state": "MA",
       "skcc_nr": "29216"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/24/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
     },
     {
       "utc_start": "18:00",
@@ -6532,6 +6752,16 @@
       "skcc_nr": "23812"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/25/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "17:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/4",
@@ -6642,6 +6872,16 @@
       "skcc_nr": "23812"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/26/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "15:00",
       "utc_end": "16:00",
       "k3y_area": "K3Y/4",
@@ -6742,6 +6982,16 @@
       "skcc_nr": "11440T"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/27/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "17:00",
       "utc_end": "19:00",
       "k3y_area": "K3Y/6",
@@ -6800,6 +7050,16 @@
       "name": "Garry",
       "state": "AUS",
       "skcc_nr": "5460C"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/28/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
     },
     {
       "utc_start": "17:00",
@@ -6892,6 +7152,16 @@
       "skcc_nr": "20696S"
     },
     {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/29/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
+    },
+    {
       "utc_start": "17:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/7",
@@ -6970,6 +7240,16 @@
       "name": "Jason",
       "state": "OH",
       "skcc_nr": "29837S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/30/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
     },
     {
       "utc_start": "17:00",
@@ -7090,6 +7370,16 @@
       "name": "Scott",
       "state": "GA",
       "skcc_nr": "25716T"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "AS-ISR",
+      "session_date": "01/31/27",
+      "callsign": "4X1WQ",
+      "name": "Avi",
+      "state": "ISRAEL",
+      "skcc_nr": "8354S"
     },
     {
       "utc_start": "14:00",
