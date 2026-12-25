@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25 @ 09:30:00Z",
+  "generated_utc": "2026-12-25 @ 09:33:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -232,6 +232,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/02/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "AS-JPN",
@@ -360,6 +370,16 @@
       "name": "Dave",
       "state": "NC",
       "skcc_nr": "1433S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/02/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -1072,6 +1092,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/03/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "06:30",
       "utc_end": "07:30",
       "k3y_area": "K3Y/1",
@@ -1230,6 +1260,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/03/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -1722,6 +1762,16 @@
       "skcc_nr": "29363S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/04/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "AS-JPN",
@@ -1850,6 +1900,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/04/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -2342,6 +2402,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/05/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "AS-JPN",
@@ -2470,6 +2540,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/05/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -2992,6 +3072,16 @@
       "skcc_nr": "22868S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/06/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "10:00",
       "utc_end": "11:00",
       "k3y_area": "K3Y/3",
@@ -3060,6 +3150,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/06/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -3582,6 +3682,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/07/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -3640,6 +3750,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/07/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -4082,6 +4202,16 @@
       "skcc_nr": "29363S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/08/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -4170,6 +4300,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/08/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -4622,6 +4762,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/09/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "09:00",
       "utc_end": "10:00",
       "k3y_area": "K3Y/4",
@@ -4670,6 +4820,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/09/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -4932,6 +5092,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/10/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "06:30",
       "utc_end": "07:30",
       "k3y_area": "K3Y/1",
@@ -4990,6 +5160,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/10/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -5182,6 +5362,16 @@
       "skcc_nr": "29363S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/11/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -5250,6 +5440,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/11/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "15:00",
@@ -5502,6 +5702,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/12/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -5550,6 +5760,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/12/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -5782,6 +6002,16 @@
       "skcc_nr": "29363S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/13/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "11:00",
       "utc_end": "13:00",
       "k3y_area": "EU-ESP",
@@ -5800,6 +6030,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/13/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -6022,6 +6262,16 @@
       "skcc_nr": "22868S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/14/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -6050,6 +6300,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/14/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "15:00",
@@ -6232,6 +6492,16 @@
       "skcc_nr": "29363S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/15/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -6270,6 +6540,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/15/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -6472,6 +6752,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/16/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "11:00",
       "utc_end": "13:00",
       "k3y_area": "EU-ESP",
@@ -6510,6 +6800,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/16/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -6622,6 +6922,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/17/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "06:30",
       "utc_end": "07:30",
       "k3y_area": "K3Y/1",
@@ -6690,6 +7000,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/17/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -6842,6 +7162,16 @@
       "skcc_nr": "26302S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/18/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -6900,6 +7230,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/18/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "16:00",
@@ -7062,6 +7402,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/19/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -7110,6 +7460,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/19/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -7292,6 +7652,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/20/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "11:00",
       "utc_end": "13:00",
       "k3y_area": "EU-ESP",
@@ -7310,6 +7680,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/20/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -7482,6 +7862,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/21/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -7510,6 +7900,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/21/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "15:00",
@@ -7632,6 +8032,16 @@
       "skcc_nr": "20696S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/22/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -7660,6 +8070,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/22/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -7812,6 +8232,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/23/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "11:00",
       "utc_end": "13:00",
       "k3y_area": "EU-ESP",
@@ -7840,6 +8270,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/23/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -7972,6 +8412,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/24/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "06:30",
       "utc_end": "07:30",
       "k3y_area": "K3Y/1",
@@ -8040,6 +8490,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/24/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -8202,6 +8662,16 @@
       "skcc_nr": "10447T"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/25/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -8260,6 +8730,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/25/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "16:00",
@@ -8382,6 +8862,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/26/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -8430,6 +8920,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/26/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -8582,6 +9082,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/27/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "11:00",
       "utc_end": "13:00",
       "k3y_area": "EU-ESP",
@@ -8600,6 +9110,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/27/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "15:00",
@@ -8712,6 +9232,16 @@
       "skcc_nr": "5460C"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/28/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -8740,6 +9270,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/28/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "15:00",
@@ -8862,6 +9402,16 @@
       "skcc_nr": "20696S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/29/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -8900,6 +9450,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/29/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "15:00",
@@ -9012,6 +9572,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/30/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "09:00",
       "utc_end": "10:00",
       "k3y_area": "K3Y/4",
@@ -9060,6 +9630,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/30/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
@@ -9222,6 +9802,16 @@
       "skcc_nr": "24446S"
     },
     {
+      "utc_start": "06:00",
+      "utc_end": "10:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/31/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "60609S"
+    },
+    {
       "utc_start": "09:00",
       "utc_end": "10:00",
       "k3y_area": "K3Y/4",
@@ -9250,6 +9840,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "22:00",
+      "k3y_area": "EU-FRA",
+      "session_date": "01/31/27",
+      "callsign": "F6HKA",
+      "name": "Bert",
+      "state": "France",
+      "skcc_nr": "6069S"
     },
     {
       "utc_start": "14:00",
