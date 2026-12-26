@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25 @ 22:06:00Z",
+  "generated_utc": "2026-12-26 @ 01:10:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -1724,6 +1724,16 @@
     {
       "utc_start": "02:00",
       "utc_end": "03:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/04/27",
+      "callsign": "N0RNM",
+      "name": "Anne",
+      "state": "WY",
+      "skcc_nr": "24702T"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
       "k3y_area": "K3Y/8",
       "session_date": "01/04/27",
       "callsign": "NQ8T",
@@ -2344,6 +2354,16 @@
     {
       "utc_start": "02:00",
       "utc_end": "03:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/05/27",
+      "callsign": "N0RNM",
+      "name": "Anne",
+      "state": "WY",
+      "skcc_nr": "24702T"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
       "k3y_area": "K3Y/8",
       "session_date": "01/05/27",
       "callsign": "NQ8T",
@@ -2950,6 +2970,16 @@
       "name": "Pat",
       "state": "ID",
       "skcc_nr": "23806S"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/06/27",
+      "callsign": "N0RNM",
+      "name": "Anne",
+      "state": "WY",
+      "skcc_nr": "24702T"
     },
     {
       "utc_start": "03:00",
@@ -3572,6 +3602,16 @@
       "skcc_nr": "16465S"
     },
     {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/07/27",
+      "callsign": "N0RNM",
+      "name": "Anne",
+      "state": "WY",
+      "skcc_nr": "24702T"
+    },
+    {
       "utc_start": "03:00",
       "utc_end": "04:00",
       "k3y_area": "K3Y/4",
@@ -4060,6 +4100,16 @@
       "name": "Scott",
       "state": "GA",
       "skcc_nr": "25716T"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/08/27",
+      "callsign": "N0RNM",
+      "name": "Anne",
+      "state": "WY",
+      "skcc_nr": "24702T"
     },
     {
       "utc_start": "03:00",
