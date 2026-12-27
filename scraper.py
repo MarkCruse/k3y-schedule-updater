@@ -20,13 +20,13 @@ STATES = set(("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA
 def parse(text, year):
     lines = text.lstrip("\ufeff").splitlines()
     header = lines[0] if lines else ""
-    match = re.search(r"Updated:\s*(\d{4}-\d\d-\d\d) @ (\d{4}) UTC\. (\d+) entr(?:ies|y)", header)
+    match = re.search(r"Updated:\s*(\d{4}-\d\d-\d\d) @ (\d{4}) UTC\. (\d{1,3}(?:,\d{3})+|\d+) entr(?:ies|y)", header)
     if not header.startswith("K3Y Op Schedule") or not match:
         raise ValueError("Missing K3Y schedule header or count")
     updated = datetime.strptime(match[1] + match[2], "%Y-%m-%d%H%M")
     if (updated.year, updated.month) not in ((year - 1, 12), (year, 1), (year, 2)):
         raise ValueError(f"Check event year {year} against source timestamp {updated} UTC")
-    expected = int(match[3])
+    expected = int(match[3].replace(",", ""))
     records, numbers, swapped = [], {}, set()
     for index, line in enumerate(lines[1:], 2):
         if not line.strip():
