@@ -46,11 +46,16 @@ def parse(text, year):
                 operator = "-".join((alternate[1], alternate[3], alternate[2].upper(), alternate[4]))
             operator = re.sub(r"(-\d+[CTS]?)_.*$", r"\1", operator, flags=re.I)
             fields = [s.strip() for s in operator.split("-")]
-            if len(fields) == 3:
-                fields.insert(2, "NA")
-            call, name, state, number = fields
-            if not all((call, name, number, area)) or not re.fullmatch(r"\d+[CTS]?", number, re.I):
-                raise ValueError("invalid operator data")
+            guest = re.fullmatch(r"([A-Z0-9/]+)-([^-]+)--?([A-Z]{3})", operator)
+            if guest and area == "OC-" + guest[3]:
+                call, name, state = guest.groups()
+                number = ""
+            else:
+                if len(fields) == 3:
+                    fields.insert(2, "NA")
+                call, name, state, number = fields
+                if not all((call, name, number, area)) or not re.fullmatch(r"\d+[CTS]?", number, re.I):
+                    raise ValueError("invalid operator data")
             if area.startswith("K3Y/") and name in STATES and state.isalpha() and len(state) > 2:
                 name, state = state, name
                 swapped.add(call)
