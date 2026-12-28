@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28 @ 13:58:00Z",
+  "generated_utc": "2026-12-28 @ 14:04:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -156,6 +156,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/02/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/02/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/02/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -178,6 +198,16 @@
       "session_date": "01/02/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/02/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -1186,6 +1216,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/03/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/03/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/03/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -1208,6 +1258,16 @@
       "session_date": "01/03/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/03/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -2136,6 +2196,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/04/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/04/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/04/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -2158,6 +2238,16 @@
       "session_date": "01/04/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/04/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -2956,6 +3046,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/05/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/05/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/05/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -2978,6 +3088,16 @@
       "session_date": "01/05/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/05/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -3826,6 +3946,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/06/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/06/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/06/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -3848,6 +3988,16 @@
       "session_date": "01/06/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/06/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -4606,6 +4756,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/07/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/07/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/07/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -4628,6 +4798,16 @@
       "session_date": "01/07/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/07/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -5306,6 +5486,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/08/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/08/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/08/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -5328,6 +5528,16 @@
       "session_date": "01/08/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/08/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -6006,6 +6216,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/09/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/09/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/09/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -6028,6 +6258,16 @@
       "session_date": "01/09/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/09/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -6506,6 +6746,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/10/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/10/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/10/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -6528,6 +6788,16 @@
       "session_date": "01/10/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/10/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -6916,6 +7186,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/11/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/11/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/11/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -6938,6 +7228,16 @@
       "session_date": "01/11/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/11/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -7366,6 +7666,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/12/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/12/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/12/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -7388,6 +7708,16 @@
       "session_date": "01/12/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/12/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -7826,6 +8156,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/13/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/13/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/13/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -7848,6 +8198,16 @@
       "session_date": "01/13/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/13/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -8206,6 +8566,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/14/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/14/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/14/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -8228,6 +8608,16 @@
       "session_date": "01/14/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/14/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -8596,6 +8986,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/15/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/15/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/15/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -8618,6 +9028,16 @@
       "session_date": "01/15/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/15/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -9016,6 +9436,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/16/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/16/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/16/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -9038,6 +9478,16 @@
       "session_date": "01/16/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/16/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -9336,6 +9786,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/17/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/17/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/17/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -9358,6 +9828,16 @@
       "session_date": "01/17/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/17/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -9746,6 +10226,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/18/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/18/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/18/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -9768,6 +10268,16 @@
       "session_date": "01/18/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/18/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -10106,6 +10616,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/19/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/19/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/19/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -10128,6 +10658,16 @@
       "session_date": "01/19/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/19/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -10516,6 +11056,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/20/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/20/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/20/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -10538,6 +11098,16 @@
       "session_date": "01/20/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/20/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -10846,6 +11416,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/21/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/21/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/21/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -10868,6 +11458,16 @@
       "session_date": "01/21/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/21/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -11166,6 +11766,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/22/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/22/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/22/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -11188,6 +11808,16 @@
       "session_date": "01/22/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/22/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -11516,6 +12146,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/23/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/23/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/23/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -11538,6 +12188,16 @@
       "session_date": "01/23/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/23/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -11846,6 +12506,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/24/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/24/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/24/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -11868,6 +12548,16 @@
       "session_date": "01/24/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/24/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -12256,6 +12946,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/25/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/25/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/25/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -12278,6 +12988,16 @@
       "session_date": "01/25/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/25/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -12616,6 +13336,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/26/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/26/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/26/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -12638,6 +13378,16 @@
       "session_date": "01/26/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/26/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -12986,6 +13736,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/27/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/27/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/27/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -13008,6 +13778,16 @@
       "session_date": "01/27/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/27/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -13266,6 +14046,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/28/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/28/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/28/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -13288,6 +14088,16 @@
       "session_date": "01/28/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/28/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -13586,6 +14396,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/29/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/29/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/29/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -13608,6 +14438,16 @@
       "session_date": "01/29/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/29/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -13906,6 +14746,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/30/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/30/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/30/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -13928,6 +14788,16 @@
       "session_date": "01/30/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/30/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
@@ -14266,6 +15136,26 @@
       "utc_end": "01:30",
       "k3y_area": "OC-AUS",
       "session_date": "01/31/27",
+      "callsign": "VK3AAP",
+      "name": "DARRIN",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/31/27",
+      "callsign": "VK5AV",
+      "name": "TIM",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/31/27",
       "callsign": "VK5CZ",
       "name": "WILLIAN",
       "state": "AUS",
@@ -14288,6 +15178,16 @@
       "session_date": "01/31/27",
       "callsign": "VK5LJ",
       "name": "LAWRIE",
+      "state": "AUS",
+      "skcc_nr": ""
+    },
+    {
+      "utc_start": "00:01",
+      "utc_end": "01:30",
+      "k3y_area": "OC-AUS",
+      "session_date": "01/31/27",
+      "callsign": "VK5PL",
+      "name": "DAVID",
       "state": "AUS",
       "skcc_nr": ""
     },
