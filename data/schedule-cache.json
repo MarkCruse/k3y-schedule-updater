@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28 @ 17:32:00Z",
+  "generated_utc": "2026-12-28 @ 18:29:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -3233,6 +3233,16 @@
     },
     {
       "utc_start": "03:00",
+      "utc_end": "05:00",
+      "k3y_area": "K3Y/0",
+      "session_date": "01/05/27",
+      "callsign": "AB0MG",
+      "name": "Red",
+      "state": "MO",
+      "skcc_nr": "29321T"
+    },
+    {
+      "utc_start": "03:00",
       "utc_end": "04:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/05/27",
@@ -5240,16 +5250,6 @@
       "name": "Rich",
       "state": "AZ",
       "skcc_nr": "28561S"
-    },
-    {
-      "utc_start": "19:00",
-      "utc_end": "21:00",
-      "k3y_area": "K3Y/0",
-      "session_date": "01/07/27",
-      "callsign": "AB0MG",
-      "name": "Red",
-      "state": "MO",
-      "skcc_nr": "29321T"
     },
     {
       "utc_start": "19:00",
