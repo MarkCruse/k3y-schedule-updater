@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28 @ 19:30:00Z",
+  "generated_utc": "2026-12-28 @ 19:34:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -1980,6 +1980,16 @@
       "name": "Nan",
       "state": "Brazil",
       "skcc_nr": "17623S"
+    },
+    {
+      "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "SA-CHI",
+      "session_date": "01/03/27",
+      "callsign": "CE3EHT",
+      "name": "Ed",
+      "state": "Chile",
+      "skcc_nr": "28313"
     },
     {
       "utc_start": "21:00",
@@ -7142,6 +7152,16 @@
       "skcc_nr": "17623S"
     },
     {
+      "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "SA-CHI",
+      "session_date": "01/10/27",
+      "callsign": "CE3EHT",
+      "name": "Ed",
+      "state": "Chile",
+      "skcc_nr": "28313"
+    },
+    {
       "utc_start": "21:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/1",
@@ -10200,6 +10220,16 @@
       "name": "Jordan",
       "state": "OR",
       "skcc_nr": "24194S"
+    },
+    {
+      "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "SA-CHI",
+      "session_date": "01/17/27",
+      "callsign": "CE3EHT",
+      "name": "Ed",
+      "state": "Chile",
+      "skcc_nr": "28313"
     },
     {
       "utc_start": "21:00",
