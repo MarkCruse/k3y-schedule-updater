@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28 @ 18:29:00Z",
+  "generated_utc": "2026-12-28 @ 18:37:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -5630,6 +5630,16 @@
       "name": "Steve",
       "state": "OH",
       "skcc_nr": "5919S"
+    },
+    {
+      "utc_start": "03:00",
+      "utc_end": "05:00",
+      "k3y_area": "K3Y/0",
+      "session_date": "01/08/27",
+      "callsign": "AB0MG",
+      "name": "Red",
+      "state": "MO",
+      "skcc_nr": "29321T"
     },
     {
       "utc_start": "03:00",
