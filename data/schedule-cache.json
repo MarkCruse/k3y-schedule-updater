@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28 @ 15:21:00Z",
+  "generated_utc": "2026-12-28 @ 16:33:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -274,6 +274,16 @@
     {
       "utc_start": "02:00",
       "utc_end": "03:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/02/27",
+      "callsign": "K1VP",
+      "name": "ED",
+      "state": "NH",
+      "skcc_nr": "16859"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
       "k3y_area": "K3Y/3",
       "session_date": "01/02/27",
       "callsign": "K3WK",
@@ -300,6 +310,16 @@
       "name": "Pat",
       "state": "ID",
       "skcc_nr": "23806S"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "03:00",
+      "k3y_area": "K3Y/9",
+      "session_date": "01/02/27",
+      "callsign": "AA9OM",
+      "name": "Darrell",
+      "state": "IN",
+      "skcc_nr": "17229S"
     },
     {
       "utc_start": "03:00",
