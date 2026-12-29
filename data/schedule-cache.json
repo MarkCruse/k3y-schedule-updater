@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29 @ 05:11:00Z",
+  "generated_utc": "2026-12-29 @ 08:16:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -563,6 +563,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/02/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/02/27",
@@ -590,6 +600,16 @@
       "name": "Peter",
       "state": "Germany",
       "skcc_nr": "30400T"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "EU-ITA",
+      "session_date": "01/02/27",
+      "callsign": "IZ0FBJ",
+      "name": "Alex",
+      "state": "Italy",
+      "skcc_nr": "24472S"
     },
     {
       "utc_start": "14:00",
@@ -1704,6 +1724,16 @@
     {
       "utc_start": "14:00",
       "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/03/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "17:00",
       "k3y_area": "EU-CZE",
       "session_date": "01/03/27",
       "callsign": "OK1LO",
@@ -2603,6 +2633,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/04/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/04/27",
@@ -3484,6 +3524,16 @@
     {
       "utc_start": "14:00",
       "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/05/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "17:00",
       "k3y_area": "EU-CZE",
       "session_date": "01/05/27",
       "callsign": "OK1LO",
@@ -4313,6 +4363,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/06/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/06/27",
@@ -5100,6 +5160,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "15:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/07/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
     },
     {
       "utc_start": "14:00",
@@ -6513,6 +6583,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/09/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "16:00",
       "k3y_area": "EU-CZE",
       "session_date": "01/09/27",
@@ -7493,6 +7573,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/11/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/11/27",
@@ -7993,6 +8083,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/12/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/12/27",
@@ -8420,6 +8520,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/13/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
     },
     {
       "utc_start": "14:00",
@@ -9723,6 +9833,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/16/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/16/27",
@@ -10523,6 +10643,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/18/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/18/27",
@@ -10933,6 +11063,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/19/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/19/27",
@@ -11330,6 +11470,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/20/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
     },
     {
       "utc_start": "14:00",
@@ -12463,6 +12613,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/23/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/23/27",
@@ -12860,6 +13020,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/24/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
     },
     {
       "utc_start": "14:00",
@@ -13283,6 +13453,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/25/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/25/27",
@@ -13663,6 +13843,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/26/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/26/27",
@@ -14020,6 +14210,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/27/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
     },
     {
       "utc_start": "14:00",
@@ -15073,6 +15273,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/30/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "22:00",
       "k3y_area": "EU-FRA",
       "session_date": "01/30/27",
@@ -15480,6 +15690,16 @@
       "name": "Avi",
       "state": "ISRAEL",
       "skcc_nr": "8354S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "17:00",
+      "k3y_area": "EU-BEL",
+      "session_date": "01/31/27",
+      "callsign": "ON7DQ",
+      "name": "Luc",
+      "state": "Belgium",
+      "skcc_nr": "14984T"
     },
     {
       "utc_start": "14:00",
