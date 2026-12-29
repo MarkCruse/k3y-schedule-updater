@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29 @ 18:56:00Z",
+  "generated_utc": "2026-12-29 @ 21:59:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -4222,6 +4222,16 @@
       "skcc_nr": "23806S"
     },
     {
+      "utc_start": "01:00",
+      "utc_end": "02:00",
+      "k3y_area": "K3Y/KL7",
+      "session_date": "01/06/27",
+      "callsign": "KL7YC",
+      "name": "Arvid",
+      "state": "AK",
+      "skcc_nr": "21670C"
+    },
+    {
       "utc_start": "02:00",
       "utc_end": "03:00",
       "k3y_area": "K3Y/7",
@@ -5050,6 +5060,16 @@
       "name": "Don",
       "state": "WI",
       "skcc_nr": "26540S"
+    },
+    {
+      "utc_start": "01:00",
+      "utc_end": "02:00",
+      "k3y_area": "K3Y/KL7",
+      "session_date": "01/07/27",
+      "callsign": "KL7YC",
+      "name": "Arvid",
+      "state": "AK",
+      "skcc_nr": "21670C"
     },
     {
       "utc_start": "02:00",
@@ -8092,6 +8112,16 @@
       "skcc_nr": "20093S"
     },
     {
+      "utc_start": "03:00",
+      "utc_end": "04:00",
+      "k3y_area": "K3Y/7",
+      "session_date": "01/12/27",
+      "callsign": "WU8T",
+      "name": "Tom",
+      "state": "OR",
+      "skcc_nr": "22868S"
+    },
+    {
       "utc_start": "04:00",
       "utc_end": "06:00",
       "k3y_area": "OC-AUS",
@@ -8560,16 +8590,6 @@
       "name": "Charles",
       "state": "AL",
       "skcc_nr": "27246T"
-    },
-    {
-      "utc_start": "03:00",
-      "utc_end": "04:00",
-      "k3y_area": "K3Y/7",
-      "session_date": "01/13/27",
-      "callsign": "WU8T",
-      "name": "Tom",
-      "state": "OR",
-      "skcc_nr": "22868S"
     },
     {
       "utc_start": "05:00",
