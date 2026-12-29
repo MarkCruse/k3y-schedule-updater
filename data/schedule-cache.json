@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29 @ 08:16:00Z",
+  "generated_utc": "2026-12-29 @ 09:54:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -400,6 +400,16 @@
       "name": "Bert",
       "state": "France",
       "skcc_nr": "6069S"
+    },
+    {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/02/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
     },
     {
       "utc_start": "08:00",
@@ -1532,6 +1542,16 @@
       "skcc_nr": "16270S"
     },
     {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/03/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "AS-JPN",
@@ -2452,6 +2472,16 @@
       "skcc_nr": "6069S"
     },
     {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/04/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "AS-JPN",
@@ -3340,6 +3370,16 @@
       "name": "Bert",
       "state": "France",
       "skcc_nr": "6069S"
+    },
+    {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/05/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
     },
     {
       "utc_start": "08:00",
@@ -4272,6 +4312,16 @@
       "skcc_nr": "6069S"
     },
     {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/06/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "11:00",
       "k3y_area": "EU-FRA",
@@ -5072,6 +5122,16 @@
       "skcc_nr": "6069S"
     },
     {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/07/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -5780,6 +5840,16 @@
       "name": "Bert",
       "state": "France",
       "skcc_nr": "6069S"
+    },
+    {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/08/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
     },
     {
       "utc_start": "08:00",
@@ -6512,6 +6582,16 @@
       "skcc_nr": "6069S"
     },
     {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/09/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "11:00",
       "k3y_area": "EU-FRA",
@@ -7032,6 +7112,16 @@
       "skcc_nr": "16270S"
     },
     {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/10/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "11:00",
       "k3y_area": "EU-FRA",
@@ -7470,6 +7560,16 @@
       "name": "Bert",
       "state": "France",
       "skcc_nr": "6069S"
+    },
+    {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/11/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
     },
     {
       "utc_start": "08:00",
@@ -8002,6 +8102,16 @@
       "skcc_nr": "6069S"
     },
     {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/12/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
+    },
+    {
       "utc_start": "08:00",
       "utc_end": "09:00",
       "k3y_area": "EU-ESP",
@@ -8480,6 +8590,16 @@
       "name": "Bert",
       "state": "France",
       "skcc_nr": "6069S"
+    },
+    {
+      "utc_start": "07:00",
+      "utc_end": "20:00",
+      "k3y_area": "EU-POL",
+      "session_date": "01/13/27",
+      "callsign": "SQ9S",
+      "name": "Adam",
+      "state": "Poland",
+      "skcc_nr": "7404C"
     },
     {
       "utc_start": "08:00",
