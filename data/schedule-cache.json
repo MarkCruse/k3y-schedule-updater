@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30 @ 02:02:00Z",
+  "generated_utc": "2026-12-30 @ 13:23:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -560,6 +560,16 @@
       "name": "Randy",
       "state": "NH",
       "skcc_nr": "1050S"
+    },
+    {
+      "utc_start": "13:00",
+      "utc_end": "14:00",
+      "k3y_area": "K3Y/2",
+      "session_date": "01/02/27",
+      "callsign": "KD2JC",
+      "name": "Joe",
+      "state": "NJ",
+      "skcc_nr": "710S"
     },
     {
       "utc_start": "13:00",
@@ -1700,6 +1710,16 @@
       "name": "Randy",
       "state": "NH",
       "skcc_nr": "1050S"
+    },
+    {
+      "utc_start": "13:00",
+      "utc_end": "14:00",
+      "k3y_area": "K3Y/2",
+      "session_date": "01/03/27",
+      "callsign": "KD2JC",
+      "name": "Joe",
+      "state": "NJ",
+      "skcc_nr": "710S"
     },
     {
       "utc_start": "13:00",
