@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30 @ 22:38:00Z",
+  "generated_utc": "2026-12-30 @ 23:28:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -90,6 +90,16 @@
       "name": "Josh",
       "state": "IN",
       "skcc_nr": "7474S"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:59",
+      "k3y_area": "K3Y/KL7",
+      "session_date": "01/02/27",
+      "callsign": "N1TX",
+      "name": "Larry",
+      "state": "AK",
+      "skcc_nr": "11052S"
     },
     {
       "utc_start": "00:00",
@@ -1250,6 +1260,16 @@
       "name": "Eric",
       "state": "MI",
       "skcc_nr": "30650T"
+    },
+    {
+      "utc_start": "00:00",
+      "utc_end": "01:59",
+      "k3y_area": "K3Y/KL7",
+      "session_date": "01/03/27",
+      "callsign": "N1TX",
+      "name": "Larry",
+      "state": "AK",
+      "skcc_nr": "11052S"
     },
     {
       "utc_start": "00:01",
@@ -6300,16 +6320,6 @@
       "name": "Terry",
       "state": "ID",
       "skcc_nr": "20359S"
-    },
-    {
-      "utc_start": "19:00",
-      "utc_end": "20:00",
-      "k3y_area": "K3Y/0",
-      "session_date": "01/08/27",
-      "callsign": "K0AF",
-      "name": "Andy",
-      "state": "IA",
-      "skcc_nr": "22366S"
     },
     {
       "utc_start": "19:00",
