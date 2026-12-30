@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30 @ 17:16:00Z",
+  "generated_utc": "2026-12-30 @ 21:42:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -332,7 +332,7 @@
       "skcc_nr": "17229S"
     },
     {
-      "utc_start": "02:05",
+      "utc_start": "02:00",
       "utc_end": "04:00",
       "k3y_area": "K3Y/KP4",
       "session_date": "01/02/27",
