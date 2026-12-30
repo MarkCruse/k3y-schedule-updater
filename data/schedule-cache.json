@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30 @ 13:23:00Z",
+  "generated_utc": "2026-12-30 @ 15:25:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -330,6 +330,16 @@
       "name": "Darrell",
       "state": "IN",
       "skcc_nr": "17229S"
+    },
+    {
+      "utc_start": "02:05",
+      "utc_end": "04:00",
+      "k3y_area": "K3Y/KP4",
+      "session_date": "01/02/27",
+      "callsign": "KP4SJ",
+      "name": "PABLO",
+      "state": "PR",
+      "skcc_nr": "8843S"
     },
     {
       "utc_start": "03:00",
