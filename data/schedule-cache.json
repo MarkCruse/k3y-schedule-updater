@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30 @ 15:25:00Z",
+  "generated_utc": "2026-12-30 @ 16:51:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -323,7 +323,7 @@
     },
     {
       "utc_start": "02:00",
-      "utc_end": "03:00",
+      "utc_end": "04:00",
       "k3y_area": "K3Y/9",
       "session_date": "01/02/27",
       "callsign": "AA9OM",
@@ -12002,16 +12002,6 @@
       "skcc_nr": "32S"
     },
     {
-      "utc_start": "01:00",
-      "utc_end": "03:00",
-      "k3y_area": "K3Y/9",
-      "session_date": "01/21/27",
-      "callsign": "WB9CYY",
-      "name": "Don",
-      "state": "WI",
-      "skcc_nr": "26540S"
-    },
-    {
       "utc_start": "04:00",
       "utc_end": "06:00",
       "k3y_area": "OC-AUS",
@@ -12350,6 +12340,16 @@
       "name": "John_Paul",
       "state": "NC",
       "skcc_nr": "32S"
+    },
+    {
+      "utc_start": "01:00",
+      "utc_end": "03:00",
+      "k3y_area": "K3Y/9",
+      "session_date": "01/22/27",
+      "callsign": "WB9CYY",
+      "name": "Don",
+      "state": "WI",
+      "skcc_nr": "26540S"
     },
     {
       "utc_start": "03:00",
@@ -14692,16 +14692,6 @@
       "skcc_nr": "24820"
     },
     {
-      "utc_start": "01:00",
-      "utc_end": "03:00",
-      "k3y_area": "K3Y/9",
-      "session_date": "01/28/27",
-      "callsign": "WB9CYY",
-      "name": "Don",
-      "state": "WI",
-      "skcc_nr": "26540S"
-    },
-    {
       "utc_start": "04:00",
       "utc_end": "06:00",
       "k3y_area": "OC-AUS",
@@ -15040,6 +15030,16 @@
       "name": "PHILIP",
       "state": "NZL",
       "skcc_nr": "24820"
+    },
+    {
+      "utc_start": "01:00",
+      "utc_end": "03:00",
+      "k3y_area": "K3Y/9",
+      "session_date": "01/29/27",
+      "callsign": "WB9CYY",
+      "name": "Don",
+      "state": "WI",
+      "skcc_nr": "26540S"
     },
     {
       "utc_start": "03:00",
