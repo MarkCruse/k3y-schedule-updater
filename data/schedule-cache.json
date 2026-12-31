@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30 @ 23:28:00Z",
+  "generated_utc": "2026-12-31 @ 00:53:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -11223,6 +11223,16 @@
     },
     {
       "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/18/27",
+      "callsign": "KG5OWB",
+      "name": "Terry",
+      "state": "TX",
+      "skcc_nr": "18054S"
+    },
+    {
+      "utc_start": "22:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/18/27",
@@ -12782,6 +12792,16 @@
       "skcc_nr": "22183S"
     },
     {
+      "utc_start": "19:00",
+      "utc_end": "20:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/22/27",
+      "callsign": "KG5OWB",
+      "name": "Terry",
+      "state": "TX",
+      "skcc_nr": "18054S"
+    },
+    {
       "utc_start": "22:00",
       "utc_end": "22:45",
       "k3y_area": "AS-JPN",
@@ -14010,6 +14030,16 @@
       "name": "NORI",
       "state": "JAPAN",
       "skcc_nr": "25300S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/25/27",
+      "callsign": "KG5OWB",
+      "name": "Terry",
+      "state": "TX",
+      "skcc_nr": "18054S"
     },
     {
       "utc_start": "22:00",
@@ -15430,6 +15460,16 @@
       "name": "Peter",
       "state": "Germany",
       "skcc_nr": "30400T"
+    },
+    {
+      "utc_start": "19:00",
+      "utc_end": "20:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/29/27",
+      "callsign": "KG5OWB",
+      "name": "Terry",
+      "state": "TX",
+      "skcc_nr": "18054S"
     },
     {
       "utc_start": "22:00",
