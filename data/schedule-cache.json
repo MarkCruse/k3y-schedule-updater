@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31 @ 00:53:00Z",
+  "generated_utc": "2026-12-31 @ 01:01:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -100,16 +100,6 @@
       "name": "Larry",
       "state": "AK",
       "skcc_nr": "11052S"
-    },
-    {
-      "utc_start": "00:00",
-      "utc_end": "02:00",
-      "k3y_area": "K3Y/KP4",
-      "session_date": "01/02/27",
-      "callsign": "KP4RD",
-      "name": "FELIX",
-      "state": "PR",
-      "skcc_nr": "10157S"
     },
     {
       "utc_start": "00:01",
@@ -340,16 +330,6 @@
       "name": "Darrell",
       "state": "IN",
       "skcc_nr": "17229S"
-    },
-    {
-      "utc_start": "02:00",
-      "utc_end": "04:00",
-      "k3y_area": "K3Y/KP4",
-      "session_date": "01/02/27",
-      "callsign": "KP4SJ",
-      "name": "PABLO",
-      "state": "PR",
-      "skcc_nr": "8843S"
     },
     {
       "utc_start": "03:00",
