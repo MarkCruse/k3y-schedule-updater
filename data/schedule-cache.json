@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31 @ 16:24:00Z",
+  "generated_utc": "2026-12-31 @ 16:53:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -2090,6 +2090,16 @@
       "name": "Paul",
       "state": "WY",
       "skcc_nr": "23479T"
+    },
+    {
+      "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "SA-ARG",
+      "session_date": "01/03/27",
+      "callsign": "LU5MMM",
+      "name": "Gian",
+      "state": "Argentina",
+      "skcc_nr": "31357"
     },
     {
       "utc_start": "20:00",
@@ -7593,6 +7603,16 @@
     },
     {
       "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "SA-ARG",
+      "session_date": "01/10/27",
+      "callsign": "LU5MMM",
+      "name": "Gian",
+      "state": "Argentina",
+      "skcc_nr": "31357"
+    },
+    {
+      "utc_start": "20:00",
       "utc_end": "23:00",
       "k3y_area": "SA-BRA",
       "session_date": "01/10/27",
@@ -10940,6 +10960,16 @@
       "name": "Jordan",
       "state": "OR",
       "skcc_nr": "24194S"
+    },
+    {
+      "utc_start": "20:00",
+      "utc_end": "21:00",
+      "k3y_area": "SA-ARG",
+      "session_date": "01/17/27",
+      "callsign": "LU5MMM",
+      "name": "Gian",
+      "state": "Argentina",
+      "skcc_nr": "31357"
     },
     {
       "utc_start": "20:00",
