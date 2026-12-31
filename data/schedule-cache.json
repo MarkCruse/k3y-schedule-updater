@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31 @ 21:59:00Z",
+  "generated_utc": "2026-12-31 @ 22:00:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -16400,6 +16400,16 @@
       "name": "Schalk",
       "state": "RSA",
       "skcc_nr": "28802"
+    },
+    {
+      "utc_start": "02:00",
+      "utc_end": "05:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/31/27",
+      "callsign": "AA6PC",
+      "name": "JR",
+      "state": "CA",
+      "skcc_nr": "30511S"
     },
     {
       "utc_start": "04:00",
