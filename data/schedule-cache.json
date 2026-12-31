@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31 @ 04:11:00Z",
+  "generated_utc": "2026-12-31 @ 04:50:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -430,6 +430,16 @@
       "name": "Adam",
       "state": "Poland",
       "skcc_nr": "7404C"
+    },
+    {
+      "utc_start": "07:00",
+      "utc_end": "08:00",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/02/27",
+      "callsign": "AD6TW",
+      "name": "Thomas",
+      "state": "CA",
+      "skcc_nr": "25009"
     },
     {
       "utc_start": "08:00",
