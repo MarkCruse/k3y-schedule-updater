@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 @ 21:32:00Z",
+  "generated_utc": "2027-01-01 @ 22:15:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -13582,6 +13582,16 @@
       "skcc_nr": "11019S"
     },
     {
+      "utc_start": "13:00",
+      "utc_end": "14:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/23/27",
+      "callsign": "KM4JEG",
+      "name": "Bobby",
+      "state": "NC",
+      "skcc_nr": "24599"
+    },
+    {
       "utc_start": "14:00",
       "utc_end": "16:00",
       "k3y_area": "AS-ISR",
@@ -13990,6 +14000,16 @@
       "name": "Jo",
       "state": "Netherlands",
       "skcc_nr": "11019S"
+    },
+    {
+      "utc_start": "13:00",
+      "utc_end": "14:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/24/27",
+      "callsign": "KM4JEG",
+      "name": "Bobby",
+      "state": "NC",
+      "skcc_nr": "24599"
     },
     {
       "utc_start": "14:00",
@@ -16273,6 +16293,16 @@
     },
     {
       "utc_start": "13:00",
+      "utc_end": "14:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/30/27",
+      "callsign": "KM4JEG",
+      "name": "Bobby",
+      "state": "NC",
+      "skcc_nr": "24599"
+    },
+    {
+      "utc_start": "13:00",
       "utc_end": "15:00",
       "k3y_area": "K3Y/8",
       "session_date": "01/30/27",
@@ -16710,6 +16740,16 @@
       "name": "Jo",
       "state": "Netherlands",
       "skcc_nr": "11019S"
+    },
+    {
+      "utc_start": "13:00",
+      "utc_end": "14:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/31/27",
+      "callsign": "KM4JEG",
+      "name": "Bobby",
+      "state": "NC",
+      "skcc_nr": "24599"
     },
     {
       "utc_start": "14:00",
