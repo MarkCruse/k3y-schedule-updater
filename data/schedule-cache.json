@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 @ 22:30:00Z",
+  "generated_utc": "2027-01-01 @ 23:10:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -933,7 +933,7 @@
     },
     {
       "utc_start": "17:00",
-      "utc_end": "18:00",
+      "utc_end": "19:00",
       "k3y_area": "K3Y/9",
       "session_date": "01/02/27",
       "callsign": "KC9IL",
@@ -969,7 +969,7 @@
       "callsign": "KK4DX",
       "name": "Lance",
       "state": "CT",
-      "skcc_nr": "30581"
+      "skcc_nr": "30581C"
     },
     {
       "utc_start": "18:00",
@@ -2102,16 +2102,6 @@
       "skcc_nr": "28701T"
     },
     {
-      "utc_start": "17:00",
-      "utc_end": "18:00",
-      "k3y_area": "K3Y/9",
-      "session_date": "01/03/27",
-      "callsign": "KC9IL",
-      "name": "Warren",
-      "state": "IL",
-      "skcc_nr": "11766S"
-    },
-    {
       "utc_start": "18:00",
       "utc_end": "19:00",
       "k3y_area": "EU-GER",
@@ -2139,7 +2129,7 @@
       "callsign": "KK4DX",
       "name": "Lance",
       "state": "CT",
-      "skcc_nr": "30581"
+      "skcc_nr": "30581C"
     },
     {
       "utc_start": "18:00",
@@ -3069,7 +3059,7 @@
       "callsign": "KK4DX",
       "name": "Lance",
       "state": "CT",
-      "skcc_nr": "30581"
+      "skcc_nr": "30581C"
     },
     {
       "utc_start": "17:00",
@@ -4969,7 +4959,7 @@
       "callsign": "KK4DX",
       "name": "Lance",
       "state": "CT",
-      "skcc_nr": "30581"
+      "skcc_nr": "30581C"
     },
     {
       "utc_start": "19:00",
@@ -5989,7 +5979,7 @@
       "callsign": "KK4DX",
       "name": "Lance",
       "state": "CT",
-      "skcc_nr": "30581"
+      "skcc_nr": "30581C"
     },
     {
       "utc_start": "00:00",
