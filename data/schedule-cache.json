@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 @ 23:16:00Z",
+  "generated_utc": "2027-01-01 @ 23:37:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -4233,6 +4233,16 @@
     },
     {
       "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/05/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
+    },
+    {
+      "utc_start": "22:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/05/27",
@@ -5133,6 +5143,16 @@
     },
     {
       "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/06/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
+    },
+    {
+      "utc_start": "22:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/06/27",
@@ -5930,6 +5950,16 @@
       "name": "Ralph",
       "state": "MS",
       "skcc_nr": "14800S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/07/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
     },
     {
       "utc_start": "22:00",
@@ -9023,6 +9053,16 @@
     },
     {
       "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/12/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
+    },
+    {
+      "utc_start": "22:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/12/27",
@@ -9493,6 +9533,16 @@
     },
     {
       "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/13/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
+    },
+    {
+      "utc_start": "22:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/13/27",
@@ -9950,6 +10000,16 @@
       "name": "Dudley",
       "state": "GA",
       "skcc_nr": "28460"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/14/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
     },
     {
       "utc_start": "22:00",
@@ -12273,6 +12333,16 @@
     },
     {
       "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/19/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
+    },
+    {
+      "utc_start": "22:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/19/27",
@@ -12652,6 +12722,16 @@
       "skcc_nr": "25300S"
     },
     {
+      "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/20/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
+    },
+    {
       "utc_start": "23:00",
       "utc_end": "23:59",
       "k3y_area": "K3Y/7",
@@ -12990,6 +13070,16 @@
       "name": "NORI",
       "state": "JAPAN",
       "skcc_nr": "25300S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/21/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
     },
     {
       "utc_start": "22:00",
@@ -15083,6 +15173,16 @@
     },
     {
       "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/26/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
+    },
+    {
+      "utc_start": "22:00",
       "utc_end": "23:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/26/27",
@@ -15420,6 +15520,16 @@
       "name": "NORI",
       "state": "JAPAN",
       "skcc_nr": "25300S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/27/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
     },
     {
       "utc_start": "00:01",
@@ -15760,6 +15870,16 @@
       "name": "NORI",
       "state": "JAPAN",
       "skcc_nr": "25300S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:59",
+      "k3y_area": "K3Y/6",
+      "session_date": "01/28/27",
+      "callsign": "W6UG",
+      "name": "Phil",
+      "state": "CA",
+      "skcc_nr": "10782S"
     },
     {
       "utc_start": "00:01",
