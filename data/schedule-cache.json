@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 @ 13:36:00Z",
+  "generated_utc": "2027-01-01 @ 14:12:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -7144,6 +7144,16 @@
     {
       "utc_start": "17:00",
       "utc_end": "18:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/09/27",
+      "callsign": "WB1ANA",
+      "name": "TOM",
+      "state": "MA",
+      "skcc_nr": "26472S"
+    },
+    {
+      "utc_start": "17:00",
+      "utc_end": "18:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/09/27",
       "callsign": "KM4JEG",
@@ -7630,6 +7640,16 @@
       "name": "Bobby",
       "state": "NC",
       "skcc_nr": "24599"
+    },
+    {
+      "utc_start": "15:00",
+      "utc_end": "17:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/10/27",
+      "callsign": "WB1ANA",
+      "name": "TOM",
+      "state": "MA",
+      "skcc_nr": "26472S"
     },
     {
       "utc_start": "15:00",
@@ -8190,6 +8210,16 @@
       "name": "Red",
       "state": "MO",
       "skcc_nr": "29321T"
+    },
+    {
+      "utc_start": "16:00",
+      "utc_end": "18:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/11/27",
+      "callsign": "WB1ANA",
+      "name": "TOM",
+      "state": "MA",
+      "skcc_nr": "26472S"
     },
     {
       "utc_start": "16:30",
