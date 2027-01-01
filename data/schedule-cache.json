@@ -16690,6 +16690,16 @@
       "name": "Bill",
       "state": "MT",
       "skcc_nr": "20930S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-CUB",
+      "session_date": "01/31/27",
+      "callsign": "CO6DE",
+      "name": "Eny",
+      "state": "CUBA",
+      "skcc_nr": "22823T"
     }
   ]
 }
