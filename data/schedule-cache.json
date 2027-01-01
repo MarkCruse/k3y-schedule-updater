@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 @ 13:28:00Z",
+  "generated_utc": "2027-01-01 @ 13:36:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -8723,6 +8723,16 @@
     },
     {
       "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/12/27",
+      "callsign": "WB1ANA",
+      "name": "TOM",
+      "state": "MA",
+      "skcc_nr": "26472S"
+    },
+    {
+      "utc_start": "14:00",
       "utc_end": "15:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/12/27",
@@ -9180,6 +9190,16 @@
       "name": "Tom",
       "state": "Germany",
       "skcc_nr": "16484S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/13/27",
+      "callsign": "WB1ANA",
+      "name": "TOM",
+      "state": "MA",
+      "skcc_nr": "26472S"
     },
     {
       "utc_start": "14:00",
@@ -10154,6 +10174,16 @@
     {
       "utc_start": "16:00",
       "utc_end": "18:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/15/27",
+      "callsign": "WB1ANA",
+      "name": "TOM",
+      "state": "MA",
+      "skcc_nr": "26472S"
+    },
+    {
+      "utc_start": "16:00",
+      "utc_end": "18:00",
       "k3y_area": "K3Y/4",
       "session_date": "01/15/27",
       "callsign": "AB4PP",
@@ -10620,6 +10650,16 @@
       "name": "Theo",
       "state": "Netherlands",
       "skcc_nr": "10082S"
+    },
+    {
+      "utc_start": "14:00",
+      "utc_end": "16:00",
+      "k3y_area": "K3Y/1",
+      "session_date": "01/16/27",
+      "callsign": "WB1ANA",
+      "name": "TOM",
+      "state": "MA",
+      "skcc_nr": "26472S"
     },
     {
       "utc_start": "14:00",
