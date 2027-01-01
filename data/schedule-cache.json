@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 @ 23:10:00Z",
+  "generated_utc": "2027-01-01 @ 23:16:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -940,6 +940,16 @@
       "name": "Warren",
       "state": "IL",
       "skcc_nr": "11766S"
+    },
+    {
+      "utc_start": "17:00",
+      "utc_end": "17:59",
+      "k3y_area": "NA-AB",
+      "session_date": "01/02/27",
+      "callsign": "VE6GL",
+      "name": "Jim",
+      "state": "AB",
+      "skcc_nr": "16520T"
     },
     {
       "utc_start": "18:00",
