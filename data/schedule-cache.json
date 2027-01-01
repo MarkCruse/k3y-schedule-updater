@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 @ 19:31:00Z",
+  "generated_utc": "2027-01-01 @ 20:10:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -16864,12 +16864,192 @@
     {
       "utc_start": "23:00",
       "utc_end": "23:01",
+      "k3y_area": "NA-AB",
+      "session_date": "01/31/27",
+      "callsign": "VA6VIV",
+      "name": "Bill",
+      "state": "AB",
+      "skcc_nr": "20930S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-AB",
+      "session_date": "01/31/27",
+      "callsign": "VE6GL",
+      "name": "Jim",
+      "state": "AB",
+      "skcc_nr": "16520T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-BC",
+      "session_date": "01/31/27",
+      "callsign": "VE7PJJ",
+      "name": "Dick",
+      "state": "BC",
+      "skcc_nr": "12180T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
       "k3y_area": "NA-CUB",
       "session_date": "01/31/27",
       "callsign": "CO6DE",
       "name": "Eny",
       "state": "CUBA",
       "skcc_nr": "22823T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-MB",
+      "session_date": "01/31/27",
+      "callsign": "VA4BDK",
+      "name": "Brad",
+      "state": "MB",
+      "skcc_nr": "26986T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-NL",
+      "session_date": "01/31/27",
+      "callsign": "VO2PRS",
+      "name": "Paul",
+      "state": "NL",
+      "skcc_nr": "8318"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VA3AR",
+      "name": "Stefan",
+      "state": "ON",
+      "skcc_nr": "25669"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VA3CBN",
+      "name": "Gregory",
+      "state": "ON",
+      "skcc_nr": "27950"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VA3CJW",
+      "name": "Chris",
+      "state": "ON",
+      "skcc_nr": "29236T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VA3FRL",
+      "name": "Rick",
+      "state": "ON",
+      "skcc_nr": "24441S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VA3TAR",
+      "name": "Ted",
+      "state": "ON",
+      "skcc_nr": "28462S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VE3FIE",
+      "name": "Richard",
+      "state": "ON",
+      "skcc_nr": "27722T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VE3HZ",
+      "name": "Harry",
+      "state": "ON",
+      "skcc_nr": "26861S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VE3MRX",
+      "name": "Bill",
+      "state": "ON",
+      "skcc_nr": "4917S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VE3RDE",
+      "name": "Roger",
+      "state": "ON",
+      "skcc_nr": "13907S"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-ON",
+      "session_date": "01/31/27",
+      "callsign": "VE3SVQ",
+      "name": "KEITH",
+      "state": "ON",
+      "skcc_nr": "27604T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-QC",
+      "session_date": "01/31/27",
+      "callsign": "VA2NW",
+      "name": "Tom",
+      "state": "QC",
+      "skcc_nr": "4889T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-QC",
+      "session_date": "01/31/27",
+      "callsign": "VE2KM",
+      "name": "Tony",
+      "state": "QC",
+      "skcc_nr": "18420T"
+    },
+    {
+      "utc_start": "23:00",
+      "utc_end": "23:01",
+      "k3y_area": "NA-QC",
+      "session_date": "01/31/27",
+      "callsign": "VE2NC",
+      "name": "Dany",
+      "state": "QC",
+      "skcc_nr": "31084T"
     }
   ]
 }
