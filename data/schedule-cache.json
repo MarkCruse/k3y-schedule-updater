@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 @ 23:37:00Z",
+  "generated_utc": "2027-01-01 @ 23:57:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -6593,6 +6593,16 @@
     },
     {
       "utc_start": "17:00",
+      "utc_end": "19:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/08/27",
+      "callsign": "WM4Q",
+      "name": "Pete",
+      "state": "TN",
+      "skcc_nr": "16465S"
+    },
+    {
+      "utc_start": "17:00",
       "utc_end": "18:00",
       "k3y_area": "K3Y/7",
       "session_date": "01/08/27",
@@ -7350,6 +7360,16 @@
       "name": "Take",
       "state": "JAPAN",
       "skcc_nr": "11167S"
+    },
+    {
+      "utc_start": "22:00",
+      "utc_end": "23:00",
+      "k3y_area": "K3Y/4",
+      "session_date": "01/09/27",
+      "callsign": "WM4Q",
+      "name": "Pete",
+      "state": "TN",
+      "skcc_nr": "16465S"
     },
     {
       "utc_start": "22:00",
