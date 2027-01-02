@@ -44,7 +44,7 @@ def parse(text, year):
             )
             if alternate and alternate[2].upper() in STATES:
                 operator = "-".join((alternate[1], alternate[3], alternate[2].upper(), alternate[4]))
-            operator = re.sub(r"(-\d+[CTS]?)_.*$", r"\1", operator, flags=re.I)
+            operator = re.sub(r"(-\d+[CTS]?)(?:_.*|-[A-Za-z]+)$", r"\1", operator, flags=re.I)
             fields = [s.strip() for s in operator.split("-")]
             guest = re.fullmatch(r"([A-Z0-9/]+)-([^-]+)--?([A-Z]{3})", operator)
             if guest and area == "OC-" + guest[3]:
