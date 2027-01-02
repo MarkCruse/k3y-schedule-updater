@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02 @ 18:29:00Z",
+  "generated_utc": "2027-01-02 @ 18:33:00Z",
   "records": [
     {
       "utc_start": "00:00",
@@ -1140,6 +1140,16 @@
       "name": "Scott",
       "state": "GA",
       "skcc_nr": "25716T"
+    },
+    {
+      "utc_start": "19:00",
+      "utc_end": "19:59",
+      "k3y_area": "K3Y/5",
+      "session_date": "01/02/27",
+      "callsign": "KE5AKL",
+      "name": "Mike",
+      "state": "NM",
+      "skcc_nr": "1113S"
     },
     {
       "utc_start": "19:00",
